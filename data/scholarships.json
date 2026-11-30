@@ -26,7 +26,7 @@
    ],
    "url": "https://www.usefp.org",
    "hash": "31bdf7bdaff27155ebe97abc841aa86b3abd4521853345d17eec6c4a68dd20ec",
-   "checked": "2026-11-23",
+   "checked": "2026-11-30",
    "needs_review": true,
    "changed_on": "2026-11-02"
   },
@@ -41,8 +41,10 @@
     "Travel allowance"
    ],
    "url": "https://www.daad.de/en/",
-   "hash": "78ce54c282bb90de8e68727641fa0c5e44466795c6e1009fb2a683909b3f7b4a",
-   "checked": "2026-11-02"
+   "hash": "ab8540d0cf09a8b6bbfe649661a0dd7ce9a6b8a54fbafdc2ad026ab730d397e7",
+   "checked": "2026-11-30",
+   "needs_review": true,
+   "changed_on": "2026-11-30"
   },
   {
    "name": "Türkiye Burslari",
@@ -58,7 +60,7 @@
    ],
    "url": "https://turkiyeburslari.gov.tr",
    "hash": "bb56ce4396350cd01ea30b1072e913ef77ccec44356c75b599273bef8abd894a",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "name": "Stipendium Hungaricum",
@@ -72,10 +74,10 @@
     "Insurance"
    ],
    "url": "https://stipendiumhungaricum.hu",
-   "hash": "59604b663aa618509ba7e678cd00c0d42b4c18dfac6e50aa750430615511852c",
-   "checked": "2026-11-23",
+   "hash": "9d43ef3db089f1a6d7d788d455439c40c5555bf3d9743c53d92062f474c71108",
+   "checked": "2026-11-30",
    "needs_review": true,
-   "changed_on": "2026-11-16"
+   "changed_on": "2026-11-30"
   },
   {
    "name": "Chinese Govt Scholarship (CSC)",
@@ -102,7 +104,7 @@
    ],
    "url": "https://www.studyinjapan.go.jp/en/",
    "hash": "a3443e2f1578f1649f7b9d98f30be2e47fa843c3a609152f8a6e13404b9b6f02",
-   "checked": "2026-11-23",
+   "checked": "2026-11-30",
    "needs_review": true,
    "changed_on": "2026-11-02"
   },
@@ -118,7 +120,7 @@
    ],
    "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
    "hash": "776d9eb47320bcd517da2703f3ddffa9179d82bf7fc4fd6e53c514700a4b575c",
-   "checked": "2026-11-23",
+   "checked": "2026-11-30",
    "needs_review": true,
    "changed_on": "2026-11-09"
   },
@@ -133,10 +135,10 @@
     "Airfare"
    ],
    "url": "https://www.gatescambridge.org",
-   "hash": "4f73258e15dd8fb164d2a9154f69a2b17d4e6da27180bb15f976609708c9b9ff",
-   "checked": "2026-11-23",
+   "hash": "d1c7720ce494b433faeb1832ddbc88b110a166041d20a14279d4fea7ec9b0bcc",
+   "checked": "2026-11-30",
    "needs_review": true,
-   "changed_on": "2026-11-23"
+   "changed_on": "2026-11-30"
   },
   {
    "name": "Australia Awards",
@@ -163,10 +165,10 @@
     "Thesis grant"
    ],
    "url": "https://cscuk.fcdo.gov.uk",
-   "hash": "b8fc67515d6d4e1141f4a94ad019d9ed3f874ba4046a77eef9bc041f91d3f520",
-   "checked": "2026-11-23",
+   "hash": "e26595422480fd8c776c1cc305c6d46284323496a9f31d2c1c2ccd0160df3900",
+   "checked": "2026-11-30",
    "needs_review": true,
-   "changed_on": "2026-11-02"
+   "changed_on": "2026-11-30"
   }
  ]
 }
