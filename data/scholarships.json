@@ -26,7 +26,7 @@
    ],
    "url": "https://www.usefp.org",
    "hash": "31bdf7bdaff27155ebe97abc841aa86b3abd4521853345d17eec6c4a68dd20ec",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "needs_review": true,
    "changed_on": "2026-11-02"
   },
@@ -42,7 +42,7 @@
    ],
    "url": "https://www.daad.de/en/",
    "hash": "ab8540d0cf09a8b6bbfe649661a0dd7ce9a6b8a54fbafdc2ad026ab730d397e7",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "needs_review": true,
    "changed_on": "2026-11-30"
   },
@@ -60,7 +60,7 @@
    ],
    "url": "https://turkiyeburslari.gov.tr",
    "hash": "bb56ce4396350cd01ea30b1072e913ef77ccec44356c75b599273bef8abd894a",
-   "checked": "2026-11-30"
+   "checked": "2026-12-07"
   },
   {
    "name": "Stipendium Hungaricum",
@@ -75,7 +75,7 @@
    ],
    "url": "https://stipendiumhungaricum.hu",
    "hash": "9d43ef3db089f1a6d7d788d455439c40c5555bf3d9743c53d92062f474c71108",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "needs_review": true,
    "changed_on": "2026-11-30"
   },
@@ -104,7 +104,7 @@
    ],
    "url": "https://www.studyinjapan.go.jp/en/",
    "hash": "a3443e2f1578f1649f7b9d98f30be2e47fa843c3a609152f8a6e13404b9b6f02",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "needs_review": true,
    "changed_on": "2026-11-02"
   },
@@ -120,7 +120,7 @@
    ],
    "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
    "hash": "776d9eb47320bcd517da2703f3ddffa9179d82bf7fc4fd6e53c514700a4b575c",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "needs_review": true,
    "changed_on": "2026-11-09"
   },
@@ -135,10 +135,10 @@
     "Airfare"
    ],
    "url": "https://www.gatescambridge.org",
-   "hash": "d1c7720ce494b433faeb1832ddbc88b110a166041d20a14279d4fea7ec9b0bcc",
-   "checked": "2026-11-30",
+   "hash": "0fe37f9a43d9aefe262eefb46cefe88bdd2f3a0d94989affad12ce45bab804c6",
+   "checked": "2026-12-07",
    "needs_review": true,
-   "changed_on": "2026-11-30"
+   "changed_on": "2026-12-07"
   },
   {
    "name": "Australia Awards",
@@ -165,10 +165,10 @@
     "Thesis grant"
    ],
    "url": "https://cscuk.fcdo.gov.uk",
-   "hash": "e26595422480fd8c776c1cc305c6d46284323496a9f31d2c1c2ccd0160df3900",
-   "checked": "2026-11-30",
+   "hash": "3606b2af2f2ff6cc955a33af534e2ea7e8f504faa934ad67c79aca4594da7134",
+   "checked": "2026-12-07",
    "needs_review": true,
-   "changed_on": "2026-11-30"
+   "changed_on": "2026-12-07"
   }
  ]
 }
