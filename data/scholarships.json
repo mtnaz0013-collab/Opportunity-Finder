@@ -26,7 +26,7 @@
    ],
    "url": "https://www.usefp.org",
    "hash": "31bdf7bdaff27155ebe97abc841aa86b3abd4521853345d17eec6c4a68dd20ec",
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "needs_review": true,
    "changed_on": "2026-11-02"
   },
@@ -41,10 +41,10 @@
     "Travel allowance"
    ],
    "url": "https://www.daad.de/en/",
-   "hash": "ab8540d0cf09a8b6bbfe649661a0dd7ce9a6b8a54fbafdc2ad026ab730d397e7",
-   "checked": "2026-12-07",
+   "hash": "9260f7edd2ac37206d17941a04007106b651d48a5b171a7544fb9e1660cfff46",
+   "checked": "2026-12-14",
    "needs_review": true,
-   "changed_on": "2026-11-30"
+   "changed_on": "2026-12-14"
   },
   {
    "name": "Türkiye Burslari",
@@ -60,7 +60,7 @@
    ],
    "url": "https://turkiyeburslari.gov.tr",
    "hash": "bb56ce4396350cd01ea30b1072e913ef77ccec44356c75b599273bef8abd894a",
-   "checked": "2026-12-07"
+   "checked": "2026-12-14"
   },
   {
    "name": "Stipendium Hungaricum",
@@ -74,10 +74,10 @@
     "Insurance"
    ],
    "url": "https://stipendiumhungaricum.hu",
-   "hash": "9d43ef3db089f1a6d7d788d455439c40c5555bf3d9743c53d92062f474c71108",
-   "checked": "2026-12-07",
+   "hash": "fb63c0e3a405df3109d6782b8006a6b5b12b09bf1c037c8c1e321e42c56a5c48",
+   "checked": "2026-12-14",
    "needs_review": true,
-   "changed_on": "2026-11-30"
+   "changed_on": "2026-12-14"
   },
   {
    "name": "Chinese Govt Scholarship (CSC)",
@@ -104,7 +104,7 @@
    ],
    "url": "https://www.studyinjapan.go.jp/en/",
    "hash": "a3443e2f1578f1649f7b9d98f30be2e47fa843c3a609152f8a6e13404b9b6f02",
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "needs_review": true,
    "changed_on": "2026-11-02"
   },
@@ -119,10 +119,10 @@
     "Living allowance"
    ],
    "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
-   "hash": "776d9eb47320bcd517da2703f3ddffa9179d82bf7fc4fd6e53c514700a4b575c",
-   "checked": "2026-12-07",
+   "hash": "bed418ce5f7c8324c2b3405ac478dfc6284c5af70cc98d29b3dc8874fda80ee7",
+   "checked": "2026-12-14",
    "needs_review": true,
-   "changed_on": "2026-11-09"
+   "changed_on": "2026-12-14"
   },
   {
    "name": "Gates Cambridge",
@@ -135,10 +135,10 @@
     "Airfare"
    ],
    "url": "https://www.gatescambridge.org",
-   "hash": "0fe37f9a43d9aefe262eefb46cefe88bdd2f3a0d94989affad12ce45bab804c6",
-   "checked": "2026-12-07",
+   "hash": "5b104f43de5265b25db537d37d2b7f5f4d2f99f62de8a9a877b5e1e3b6be87d0",
+   "checked": "2026-12-14",
    "needs_review": true,
-   "changed_on": "2026-12-07"
+   "changed_on": "2026-12-14"
   },
   {
    "name": "Australia Awards",
@@ -165,10 +165,10 @@
     "Thesis grant"
    ],
    "url": "https://cscuk.fcdo.gov.uk",
-   "hash": "3606b2af2f2ff6cc955a33af534e2ea7e8f504faa934ad67c79aca4594da7134",
-   "checked": "2026-12-07",
+   "hash": "ac0260083ab2887f67cc8afad8f1940a4a39ed5b5016938e7a339b7c4d0cb4f4",
+   "checked": "2026-12-14",
    "needs_review": true,
-   "changed_on": "2026-12-07"
+   "changed_on": "2026-12-14"
   }
  ]
 }
