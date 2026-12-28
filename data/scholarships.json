@@ -26,7 +26,7 @@
    ],
    "url": "https://www.usefp.org",
    "hash": "31bdf7bdaff27155ebe97abc841aa86b3abd4521853345d17eec6c4a68dd20ec",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "needs_review": true,
    "changed_on": "2026-11-02"
   },
@@ -59,10 +59,10 @@
     "Insurance"
    ],
    "url": "https://turkiyeburslari.gov.tr",
-   "hash": "20254b623975d42af9744c94a20098af2c250738abc5be174c4c724bd91a9484",
-   "checked": "2026-12-21",
+   "hash": "2470fc588515039880af59d7f1cc9340211c5a3e032ccaef3a6c3ef409b77a6d",
+   "checked": "2026-12-28",
    "needs_review": true,
-   "changed_on": "2026-12-21"
+   "changed_on": "2026-12-28"
   },
   {
    "name": "Stipendium Hungaricum",
@@ -76,10 +76,10 @@
     "Insurance"
    ],
    "url": "https://stipendiumhungaricum.hu",
-   "hash": "fdc4a15149f0457bde71d4f837066354d793dd86efed2107a72c400bb2261675",
-   "checked": "2026-12-21",
+   "hash": "091d845ede3bd001d0b69d351cbed40d83cc796070c6af8de2a67b52bca08ed8",
+   "checked": "2026-12-28",
    "needs_review": true,
-   "changed_on": "2026-12-21"
+   "changed_on": "2026-12-28"
   },
   {
    "name": "Chinese Govt Scholarship (CSC)",
@@ -106,7 +106,7 @@
    ],
    "url": "https://www.studyinjapan.go.jp/en/",
    "hash": "6ba88422fd3b162fe4bd750e253b32074ba34a4f394c1dc45cfed8822c7c48ef",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "needs_review": true,
    "changed_on": "2026-12-21"
   },
@@ -122,7 +122,7 @@
    ],
    "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
    "hash": "bed418ce5f7c8324c2b3405ac478dfc6284c5af70cc98d29b3dc8874fda80ee7",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "needs_review": true,
    "changed_on": "2026-12-14"
   },
@@ -138,7 +138,7 @@
    ],
    "url": "https://www.gatescambridge.org",
    "hash": "cb37fff958aaa24c71fd0d3c471eeeeb4b02f8573fc0acf0dd9051b873e266ce",
-   "checked": "2026-12-21",
+   "checked": "2026-12-28",
    "needs_review": true,
    "changed_on": "2026-12-21"
   },
@@ -167,10 +167,10 @@
     "Thesis grant"
    ],
    "url": "https://cscuk.fcdo.gov.uk",
-   "hash": "ac0260083ab2887f67cc8afad8f1940a4a39ed5b5016938e7a339b7c4d0cb4f4",
-   "checked": "2026-12-21",
+   "hash": "cc42795ce2d4195815636ebd26c52162193074009917a0bbc5a2bd967b0d0fb5",
+   "checked": "2026-12-28",
    "needs_review": true,
-   "changed_on": "2026-12-14"
+   "changed_on": "2026-12-28"
   }
  ]
 }
