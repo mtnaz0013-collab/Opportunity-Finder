@@ -1,17 +1,83 @@
 {
- "updated": "2027-01-01",
- "rejected_as_suspicious": 0,
+ "updated": "2027-01-02",
+ "rejected_as_suspicious": 5,
  "jobs": [
   {
-   "title": "AI Research Engineer",
-   "company": "Graphcore",
-   "location": "Bristol; Cambridge; London",
+   "title": "Cloud Engineer",
+   "company": "The Exploration Company",
+   "location": "Bordeaux",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": true,
+   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/cloud-engineer-bordeaux-7385",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Combustion Engineer",
+   "company": "The Exploration Company",
+   "location": "Bordeaux",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": true,
+   "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/combustion-engineer-bordeaux-305259",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Design System Lead",
+   "company": "Kaluza",
+   "location": "Bristol, UK",
    "country": "UK",
    "remote": false,
    "visa": true,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/ai-research-engineer-bristol-cambridge-london-80231",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/design-system-lead-bristol-292045",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "ECLSS V&V Engineer Intern",
+   "company": "The Exploration Company",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": true,
+   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/eclss-vv-engineer-intern-munich-467750",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Head of Enterprise Product",
+   "company": "N8N",
+   "location": "Germany",
+   "country": "Germany",
+   "remote": false,
+   "visa": true,
+   "url": "https://www.arbeitnow.com/jobs/companies/n8n/head-of-enterprise-product-germany-344821",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Internship- Mechanical Design & Integration",
+   "company": "Fiducial",
+   "location": "Delft",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": true,
+   "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-mechanical-design-integration-delft-360351",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Lead Designer",
+   "company": "Kaluza",
+   "location": "Paris, France",
+   "country": "France",
+   "remote": false,
+   "visa": true,
+   "url": "https://www.arbeitnow.fr/jobs/companies/kaluza/lead-designer-paris-232285",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Medior Software Engineer",
@@ -22,62 +88,40 @@
    "visa": true,
    "url": "https://www.arbeitnow.nl/jobs/companies/spectral/medior-software-engineer-amsterdam-225386",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Principal Cloud Engineer",
-   "company": "Graphcore",
-   "location": "Bristol",
+   "title": "Platform Engineer (C3)",
+   "company": "Kaluza",
+   "location": "London, UK",
    "country": "UK",
    "remote": false,
    "visa": true,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/principal-cloud-engineer-bristol-446783",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/platform-engineer-c3-london-434324",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Principal Product Engineer",
-   "company": "Graphcore",
-   "location": "Bristol",
-   "country": "UK",
+   "title": "Product Manager (CCaaS) - (Fluent French & English)",
+   "company": "Kaluza",
+   "location": "Paris, France",
+   "country": "France",
    "remote": false,
    "visa": true,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/principal-product-engineer-bristol-179015",
+   "url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-ccaas-fluent-french-english-paris-184552",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Principal Software Architect",
-   "company": "Graphcore",
-   "location": "Cambridge",
-   "country": "UK",
+   "title": "Product Manager - Contact center as a Service- ( Français/ Anglais)",
+   "company": "Kaluza",
+   "location": "Paris, France",
+   "country": "France",
    "remote": false,
    "visa": true,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/principal-software-architect-cambridge-191305",
+   "url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-contact-center-as-a-service-francais-anglais-paris-75397",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Principal Software Architect",
-   "company": "Graphcore",
-   "location": "Bristol",
-   "country": "UK",
-   "remote": false,
-   "visa": true,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/principal-software-architect-bristol-350473",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Board Test Engineer",
-   "company": "Graphcore",
-   "location": "Bristol",
-   "country": "UK",
-   "remote": false,
-   "visa": true,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-board-test-engineer-bristol-433291",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Senior Business Controller (Operations)",
@@ -88,29 +132,29 @@
    "visa": true,
    "url": "https://www.arbeitnow.nl/jobs/companies/hg-international-bv/senior-business-controller-operations-almere-379427",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Software Engineer (Typescript / Rust)",
-   "company": "Reactive Markets",
-   "location": "Remote",
-   "country": "Europe/Other",
-   "remote": true,
+   "title": "Senior Product Manager - Core Platform (Engine, Scale & Reliability)",
+   "company": "N8N",
+   "location": "Germany",
+   "country": "Germany",
+   "remote": false,
    "visa": true,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/reactive-markets/senior-software-engineer-typescript-rust-united-kingdom-79795",
+   "url": "https://www.arbeitnow.com/jobs/companies/n8n/senior-product-manager-core-platform-engine-scale-reliability-germany-224144",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Software Engineer - Exchange",
-   "company": "Fanaticsfbg",
-   "location": "London",
+   "title": "Software Engineer: Forward Deployed Engineering",
+   "company": "Kaluza",
+   "location": "Bristol, UK",
    "country": "UK",
    "remote": false,
    "visa": true,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/senior-software-engineer-exchange-london-172467",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/software-engineer-forward-deployed-engineering-bristol-365559",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Team Lead Software Engineering",
@@ -121,7 +165,7 @@
    "visa": true,
    "url": "https://www.arbeitnow.nl/jobs/companies/spectral/team-lead-software-engineering-amsterdam-178025",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "(Group) Account Director (all genders), 80-100%",
@@ -132,7 +176,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/scholz-friends/group-account-director-all-genders-80-100-zurich-376547",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "(MSc/PhD) AI Research Intern, LLMs, Causal Inference & Decision Making",
@@ -143,84 +187,117 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/prosus/msc-phd-ai-research-intern-llms-causal-inference-decision-making-amsterdam-235908",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "(Senior) Java Fullstack Developer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "location": "Hamburg, Hamburg, Deutschland",
+   "title": "(Senior) Backend Engineer (f/m/d)",
+   "company": "bunch",
+   "location": "Berlin",
    "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-490584",
+   "url": "https://www.arbeitnow.com/jobs/companies/bunch/senior-backend-engineer-berlin-138038",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "(Senior) Manager*in Geschäfts- & Unternehmensentwicklung",
-   "company": "Deutscher Fußball-Bund",
-   "location": "Frankfurt am Main",
+   "title": "(Senior) Fund Accounting & Reporting Manager",
+   "company": "bunch",
+   "location": "Berlin",
    "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/deutscher-fussball-bund/senior-managerin-geschafts-unternehmensentwicklung-frankfurt-am-main-12635",
+   "url": "https://www.arbeitnow.com/jobs/companies/bunch/senior-fund-accounting-reporting-manager-berlin-458524",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "location": "Karlsruhe, Baden-Württemberg, Deutschland",
+   "title": "(Senior) MSP Partner Manager Germany (m/f/x)",
+   "company": "Eye Security",
+   "location": "Germany",
    "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-17738",
+   "url": "https://www.arbeitnow.com/jobs/companies/eye-security/senior-msp-partner-manager-germany-berlin-40499",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "(Senior) Sales Manager Außendienst (all genders)",
-   "company": "Inovisco",
-   "location": "Remote - Leipzig",
-   "country": "Germany",
-   "remote": true,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/inovisco/remote-senior-sales-manager-aussendienst-all-genders-79897",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "(Senior) Sales Manager Außendienst (all genders)",
-   "company": "Inovisco",
-   "location": "Remote - Nürnberg",
-   "country": "Europe/Other",
-   "remote": true,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/inovisco/remote-senior-sales-manager-aussendienst-all-genders-437008",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "(Senior) Social Media Manager (m/w/d)",
-   "company": "Rosental Organics GmbH",
-   "location": "Berlin, Berlin, Deutschland",
+   "title": "(Senior) Project Manager (m/w/d) / Print & Digital",
+   "company": "Wppproduction",
+   "location": "Hamburg",
    "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/rosental-organics-gmbh/senior-social-media-manager-berlin-75321",
+   "url": "https://www.arbeitnow.com/jobs/companies/wppproduction/senior-project-manager-print-digital-hamburg-316091",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "AI Automation Engineer (m/w/d)",
-   "company": "VanSprint GmbH",
-   "location": "Darmstadt",
+   "title": "(Senior) Sales Manager (m/w/d) - Technischer Vertrieb",
+   "company": "MY Humancapital GmbH",
+   "location": "Burghausen",
    "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/senior-sales-manager-technischer-vertrieb-burghausen-175394",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "(Senior) Sales Manager (m/w/d) | Heidenheim",
+   "company": "hairfree",
+   "location": "Heidenheim",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/hairfree/senior-sales-manager-heidenheim-128342",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "(Senior) Sales Manager (m/w/d) | Neuss",
+   "company": "hairfree",
+   "location": "Neuss",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/hairfree/senior-sales-manager-neuss-288225",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "(Senior) Sales Manager (m/w/d) | Traunstein",
+   "company": "hairfree",
+   "location": "Traunstein",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/hairfree/senior-sales-manager-traunstein-166542",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "3D-Konstrukteur (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/3d-konstrukteur-munich-72304",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "AI Automation Engineer",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "country": "France",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/ai-automation-engineer-paris-65324",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "AI Engineer",
@@ -231,7 +308,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/holies/ai-engineer-amsterdam-422825",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "AI Engineer",
@@ -242,7 +319,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/ai-engineer-woerden-361077",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "AI Scientist - Agentic Engineering",
+   "company": "Mistral.ai",
+   "location": "Paris",
+   "country": "France",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-scientist-agentic-engineering-paris-146022",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "AI Strategy & Engineering Expert-Pool",
@@ -253,7 +341,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/ai-strategy-engineering-expert-pool-zug-zurich-luzern-bern-187215",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "AI-ready Solutions Architect - Workplace & Security",
@@ -264,73 +352,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/epic-fusion-ag/ai-ready-solutions-architect-workplace-security-zurich-flughafen-446009",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Account Director",
-   "company": "Jobgether",
-   "location": "Switzerland",
-   "country": "Switzerland",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/account-director-switzerland-49415",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Account Director",
-   "company": "Jobgether",
-   "location": "Netherlands",
+   "title": "Account Executive - Inside Sales",
+   "company": "Lightspeedhq",
+   "location": "Amsterdam",
    "country": "Netherlands",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/jobgether/account-director-netherlands-212814",
+   "url": "https://www.arbeitnow.nl/jobs/companies/lightspeedhq/account-executive-inside-sales-amsterdam-222812",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Account Executive",
-   "company": "Jobgether",
-   "location": "Switzerland",
-   "country": "Switzerland",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/account-executive-switzerland-358936",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Account Executive",
-   "company": "Jobgether",
-   "location": "Netherlands",
-   "country": "Netherlands",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/jobgether/account-executive-netherlands-478542",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Account Executive (French Speaking)",
-   "company": "Source",
-   "location": "Paris",
-   "country": "France",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/source/account-executive-french-speaking-paris-180598",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Account Executive - Germany 🇩🇪",
-   "company": "Doctrine",
-   "location": "Düsseldorf",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/doctrine/account-executive-germany-dusseldorf-132548",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Account Executive - Poland Region",
@@ -341,7 +374,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/shiftbase-bv/account-executive-poland-region-zoetermeer-418333",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Account Executive - Spain Region",
@@ -352,40 +385,62 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/shiftbase-bv/account-executive-spain-region-zoetermeer-66549",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Account Executive - UKI - Greenfield",
-   "company": "Coreweaveu",
+   "title": "Account Executive DACH",
+   "company": "Aikido Security",
+   "location": "Remote job",
+   "country": "Europe/Other",
+   "remote": true,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/aikido-security/remote-account-executive-dach-munich-98880",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Account Executive Deutschland",
+   "company": "Innova Market Insights",
+   "location": "Remote job",
+   "country": "Europe/Other",
+   "remote": true,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/innova-market-insights/remote-account-executive-deutschland-dusseldorf-52339",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Account Executive, Digital Natives",
+   "company": "Mistral.ai",
    "location": "London",
    "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweaveu/account-executive-uki-greenfield-london-447002",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/account-executive-digital-natives-london-497251",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Accounts Receivable and Work Order Coordinator Virtual Assistant",
-   "company": "Jobgether",
-   "location": "Switzerland",
-   "country": "Switzerland",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/accounts-receivable-and-work-order-coordinator-virtual-assistant-switzerland-79838",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Aerospace Inspector - Composites Level II",
-   "company": "SQA Services",
-   "location": "Lincoln, NE",
+   "title": "Account Executive, Enterprise",
+   "company": "Flexport",
+   "location": "",
    "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/sqa-services/aerospace-inspector-composites-level-ii-lincoln-ne-10051",
+   "url": "https://www.arbeitnow.com/jobs/companies/flexport/account-executive-enterprise-347522",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Account Management Analyst",
+   "company": "Atominvest",
+   "location": "London",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/atominvest/account-management-analyst-london-440979",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Afstudeerstage | Marketing & Propositieontwikkeling",
@@ -396,95 +451,117 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/centric/afstudeerstage-marketing-propositieontwikkeling-gouda-26712",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Analytics Manager",
-   "company": "Wundermanthompson",
+   "title": "Analyst IT Data Governance",
+   "company": "coni+partner AG",
+   "location": "Zürich",
+   "country": "Switzerland",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/analyst-it-data-governance-zurich-72535",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Application Engineer (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Pfaffenhofen an der Ilm",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/application-engineer-pfaffenhofen-an-der-ilm-282314",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Application Operations Manager Medizininformatik (m/w/d), 100%",
+   "company": "SCHILLER Schweiz AG",
+   "location": "Obfelden",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/schiller-schweiz-ag/application-operations-manager-medizininformatik-100-obfelden-172434",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Application Operations Manager – Informatique médicale (h/f/d), 100%",
+   "company": "SCHILLER Schweiz AG",
+   "location": "Châtel-Saint-Denis",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/schiller-schweiz-ag/application-operations-manager-informatique-medicale-100-chatel-saint-denis-384213",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-32065",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Mülheim",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-157337",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Assistant Group Accountant",
+   "company": "Sophos",
+   "location": "United Kingdom",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/sophos/assistant-group-accountant-united-kingdom-293718",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Associate AI Deployment Strategist",
+   "company": "Mistral.ai",
    "location": "London",
    "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/analytics-manager-london-318684",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/associate-ai-deployment-strategist-london-407027",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Anti-Financial Crime Training Specialist",
-   "company": "Qonto",
-   "location": "Paris, France",
+   "title": "Associate AI Deployment Strategist",
+   "company": "Mistral.ai",
+   "location": "Paris",
    "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/qonto/anti-financial-crime-training-specialist-paris-14350",
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/associate-ai-deployment-strategist-paris-498476",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "App Testers wanted in Switzerland!",
-   "company": "Tester Work",
-   "location": "Remote job",
-   "country": "Europe/Other",
-   "remote": true,
-   "visa": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/tester-work/remote-app-testers-wanted-in-switzerland-switzerland-anywhere-384635",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Application Specialist, Financial Data",
-   "company": "Alphasense",
-   "location": "London, Greater London",
+   "title": "Associate Project Manager",
+   "company": "hyperexponential",
+   "location": "London (hybrid)",
    "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/alphasense/application-specialist-financial-data-london-greater-london-365975",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/associate-project-manager-london-34840",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Applikationsentwickler",
-   "company": "Callista Group AG",
-   "location": "Zürich, Zürich, Switzerland",
-   "country": "Switzerland",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikationsentwickler-zurich-151634",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Asesor de ventas Entel Remarketing / Trabaja desde casa / Descanso fijo Domingos y feriados",
-   "company": "Jobgether",
-   "location": "Switzerland",
-   "country": "Switzerland",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/asesor-de-ventas-entel-remarketing-trabaja-desde-casa-descanso-fijo-domingos-y-feriados-switzerland-479072",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Associate Director Media Consulting (Mensch) Finance",
-   "company": "wppmedia",
-   "location": "Frankfurt",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/associate-director-media-consulting-mensch-finance-frankfurt-449863",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Associate Manager, Influencer Marketing",
-   "company": "Jobgether",
-   "location": "Switzerland",
-   "country": "Switzerland",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/associate-manager-influencer-marketing-switzerland-411675",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Atlassian Senior Consultant - Cloud Practice",
@@ -495,18 +572,95 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/valiantys/atlassian-senior-consultant-cloud-practice-rotterdam-south-holland-netherlands-395299",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Ausbildung zur Medizinischen Fachangestellten (m/w/d)",
-   "company": "PraxisEins",
-   "location": "Bottrop-Eigen",
+   "title": "Avaloq-Developer Credit and IT Core Banking Processes",
+   "company": "coni+partner AG",
+   "location": "Zürich",
+   "country": "Switzerland",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/avaloq-developer-credit-and-it-core-banking-processes-zurich-111516",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "B2B Lead Generation & Digital Marketing Manager",
+   "company": "mirakl",
+   "location": "Paris",
+   "country": "France",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/mirakl/b2b-lead-generation-digital-marketing-manager-paris-208882",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Backup & Recovery Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "country": "Switzerland",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/backup-recovery-engineer-basel-68156",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Braunschweig - Junior Fleet Care Manager (M/W/D)",
+   "company": "Roadsurfer",
+   "location": "Braunschweig",
    "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/praxiseins/ausbildung-zur-medizinischen-fachangestellten-bottrop-eigen-270881",
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-fleet-care-manager-271224",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Braunschweig - Junior Flottenmanagement (M/W/D)",
+   "company": "Roadsurfer",
+   "location": "Braunschweig",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-flottenmanagement-402393",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Braunschweig - Junior Fuhrparkleiter (M/W/D)",
+   "company": "Roadsurfer",
+   "location": "Braunschweig",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-junior-fuhrparkleiter-330846",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Braunschweig - Station Allrounder (M/W/D)",
+   "company": "Roadsurfer",
+   "location": "Braunschweig",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-station-allrounder-48318",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Braunschweig - Station Service Specialist (M/W/D)",
+   "company": "Roadsurfer",
+   "location": "Braunschweig",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/braunschweig-station-service-specialist-490104",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Business Analyst (Public Sector)",
@@ -517,7 +671,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-public-sector-bern-22787",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Business Analyst Processes and Data",
@@ -528,29 +682,40 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-processes-and-data-zurich-109948",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Business Operations Assistant (all genders) – AI & Management Support",
-   "company": "Invensity Group",
-   "location": "Stuttgart (Hybrid)",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/invensity-group/business-operations-assistant-all-genders-ai-management-support-stuttgart-hybrid-391709",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Business Systems & AI Analyst",
-   "company": "Full Stack Supply Co",
-   "location": "Chamonix, France",
+   "title": "Business Development Manager – Data Center and AI Infrastructure",
+   "company": "Ant-Tech",
+   "location": "Paris",
    "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/full-stack-supply-co/business-systems-ai-analyst-chamonix-465554",
+   "url": "https://www.arbeitnow.fr/jobs/companies/ant-tech/business-development-manager-data-center-and-ai-infrastructure-paris-227307",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Business Development Representative",
+   "company": "Dandy",
+   "location": "Germany - Berlin",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/dandy/business-development-representative-berlin-134758",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Business Development Representative — VIE  Germany",
+   "company": "Alta Ares",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/alta-ares/business-development-representative-vie-germany-munich-322580",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Business Systems & AI Analyst",
@@ -561,7 +726,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/full-stack-supply-co/business-systems-ai-analyst-lausanne-131973",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Business Systems & AI Analyst",
@@ -572,73 +737,40 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/full-stack-supply-co/business-systems-ai-analyst-le-chable-66259",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "C&B Specialist | Head Office",
-   "company": "Jobgether",
-   "location": "Switzerland",
-   "country": "Switzerland",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/cb-specialist-head-office-switzerland-398478",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "CDD - Compensation & Benefits Lead (x/f/m)",
-   "company": "Doctolib",
-   "location": "Paris",
+   "title": "CDI - Head of Accounting H/F",
+   "company": "AMI PARIS",
+   "location": "Paris, Île-de-France, France",
    "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/cdd-compensation-benefits-lead-levallois-perret-55767",
+   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/cdi-head-of-accounting-h-f-paris-220005",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "CRM Manager (H/F)",
-   "company": "SAS KOALA INTERACTIVE",
-   "location": "Levallois-Perret",
-   "country": "Europe/Other",
+   "title": "CDI - Responsable de domaine projet ERP F/H",
+   "company": "FLEURY MICHON",
+   "location": "La Meilleraie-Tillay, Pays de la Loire, France",
+   "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/sas-koala-interactive/crm-manager-h-f-levallois-perret-434520",
+   "url": "https://www.arbeitnow.fr/jobs/companies/fleury-michon/cdi-responsable-de-domaine-projet-erp-f-h-la-meilleraie-tillay-474814",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Chief E-Commerce & Marketing Officer (m/w/d)",
-   "company": "Calumet",
-   "location": "Hamburg - Office",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/calumet/chief-e-commerce-marketing-officer-hamburg-office-105734",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-   "company": "virtual7 GmbH",
-   "location": "Homeoffice",
-   "country": "Europe/Other",
-   "remote": true,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Cloud Platform Engineer (AWS)",
-   "company": "Ensono",
+   "title": "Capacity Manager (Agentic Search)",
+   "company": "Nebius",
    "location": "London",
    "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ensono/cloud-platform-engineer-aws-london-249623",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/capacity-manager-agentic-search-london-46834",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Cloud and Platform Engineer",
@@ -649,18 +781,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-281629",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Commercial Account Executive",
-   "company": "Jobgether",
-   "location": "Netherlands",
-   "country": "Netherlands",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/jobgether/commercial-account-executive-netherlands-91091",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Commercial Account Executive - Benelux",
@@ -671,7 +792,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/jobgether/commercial-account-executive-benelux-netherlands-69577",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Commercial Account Executive, Acquisition | Remote | Netherlands",
@@ -682,7 +803,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/grafanalabs/commercial-account-executive-acquisition-remote-netherlands-426991",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Commercial Director",
@@ -693,18 +814,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/bookboost/remote-commercial-director-298007",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Communications Lead",
-   "company": "Peec AI",
-   "location": "Berlin",
-   "country": "Germany",
-   "remote": false,
+   "title": "Compliance & Security Lead",
+   "company": "Triggerdev",
+   "location": "Remote or Hybrid UK",
+   "country": "UK",
+   "remote": true,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/communications-lead-berlin-289254",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/triggerdev/remote-compliance-security-lead-118625",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Consultant in Public Sector",
@@ -715,7 +836,51 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/consultant-in-public-sector-zurich-345043",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Consultant(e) Support Paie & DSN",
+   "company": "Alassio",
+   "location": "Paris",
+   "country": "France",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/alassio/consultante-support-paie-dsn-paris-222599",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Controller (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/controller-munich-431872",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Copywriter",
+   "company": "Pergolux",
+   "location": "Berlin | Global Team",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/pergolux/copywriter-berlin-15548",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Corporate Account Executive - Public Sector",
+   "company": "Avepoint",
+   "location": "London",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/avepoint/corporate-account-executive-public-sector-london-40609",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Customer Service Representative",
@@ -727,7 +892,29 @@
    "salary": "$14 - $20/hour",
    "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
    "source": "Remotive",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Customer Service Specialist (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/customer-service-specialist-munich-353831",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Customer Success Associate",
+   "company": "Aphex",
+   "location": "London Office",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/aphex/customer-success-associate-london-240719",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Customer Success Manager",
@@ -738,161 +925,106 @@
    "visa": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/doctrine/customer-success-manager-paris-137070",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Customer Support Manager",
-   "company": "Peec AI",
-   "location": "Berlin",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/customer-support-manager-berlin-137056",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Data & AI Enablement Manager:in (f/m/d)",
-   "company": "Smartbroker",
-   "location": "Berlin",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/smartbroker/data-ai-enablement-managerin-berlin-32329",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Data & Analytics traineeship Noord-Brabant",
-   "company": "The Trainee Company",
-   "location": "Breda, Noord-Brabant, Nederland",
-   "country": "Europe/Other",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/data-analytics-traineeship-noord-brabant-breda-396948",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Data Analytics Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "location": "Homeoffice",
-   "country": "Europe/Other",
-   "remote": true,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Data Center Technician (all genders)",
-   "company": "Contabo",
-   "location": "Lauterbourg",
-   "country": "Europe/Other",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/contabo/data-center-technician-all-genders-lauterbourg-98886",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Data Engineer (everyone is welcome)",
-   "company": "Sirius Facilities GmbH",
-   "location": "Berlin SGS",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/sirius-facilities-gmbh/data-engineer-everyone-is-welcome-berlin-sgs-311340",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Data Engineer III - FMX",
-   "company": "Fanaticsfbg",
-   "location": "London",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/data-engineer-iii-fmx-london-46445",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Data Planner (CRM)",
-   "company": "Wundermanthompson",
-   "location": "London",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/data-planner-crm-london-283800",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Data Planning Director",
-   "company": "Wundermanthompson",
-   "location": "London",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/data-planning-director-london-69475",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Data Scientist – Statistisch Onderzoek",
-   "company": "The Trainee Company",
-   "location": "Eindhoven, Noord-Brabant, Nederland",
+   "title": "Data Officer",
+   "company": "Keune Haircosmetics Manufacturing B.V.",
+   "location": "Soest, Utrecht, Nederland",
    "country": "Netherlands",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/data-scientist-statistisch-onderzoek-eindhoven-489958",
+   "url": "https://www.arbeitnow.nl/jobs/companies/keune-haircosmetics-manufacturing-bv/data-officer-soest-463839",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Deployment Strategist",
-   "company": "Comand Ai",
+   "title": "Data Platform Engineer",
+   "company": "Fanduel",
+   "location": "Edinburgh",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-platform-engineer-edinburgh-284055",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Data Scientist H/F - Paris",
+   "company": "AVISIA",
+   "location": "Paris, Île-de-France, France",
+   "country": "France",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/avisia/data-scientist-h-f-paris-378765",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Delivery Engineer",
+   "company": "hyperexponential",
+   "location": "London (hybrid)",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/delivery-engineer-london-8294",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Delivery Lead",
+   "company": "hyperexponential",
+   "location": "London (hybrid)",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/delivery-lead-london-376066",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "DevOps, Core Platform",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
    "location": "Paris",
    "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/comand-ai/deployment-strategist-paris-475749",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/devops-core-platform-paris-97035",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Director Media Consulting (Mensch) Finance",
-   "company": "wppmedia",
-   "location": "Frankfurt",
-   "country": "Germany",
+   "title": "Digital Marketing Manager",
+   "company": "The Flex",
+   "location": "London",
+   "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/director-media-consulting-mensch-finance-frankfurt-496467",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/the-flex/digital-marketing-manager-london-418174",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Director Sales & Growth (m/w/d)",
-   "company": "Octopus Energy Group",
-   "location": "Munich (DE)",
-   "country": "Germany",
+   "title": "Director Of Development Benelux",
+   "company": "Leonardo Hotels",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "country": "Netherlands",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/octopus-energy-group/director-sales-growth-munich-de-14910",
+   "url": "https://www.arbeitnow.nl/jobs/companies/leonardo-hotels/director-of-development-benelux-amsterdam-448302",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Director of Human Resources",
-   "company": "CesiumAstro",
-   "location": "Munich, Germany",
-   "country": "Germany",
+   "title": "Director of Agency Development",
+   "company": "Stackadapt",
+   "location": "",
+   "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/director-of-human-resources-munich-germany-453147",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/stackadapt/director-of-agency-development-406304",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Director, Circuit Design Engineering | 1740",
@@ -903,40 +1035,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/sitimecorporation/director-circuit-design-engineering-1740-341422",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Director, Post-Silicon Validation",
-   "company": "Graphcore",
-   "location": "Bristol",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/director-post-silicon-validation-bristol-276464",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Director, Silicon Verification",
-   "company": "Graphcore",
-   "location": "Bristol",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/director-silicon-verification-bristol-12316",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Director, Tech Solution Consulting (Adobe)",
-   "company": "Map",
-   "location": "London",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/map/director-tech-solution-consulting-adobe-london-499927",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Dynamics 365 CRM Solution Architect",
@@ -947,29 +1046,40 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/dynamics-365-crm-solution-architect-zurich-395320",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Education Content Developer",
-   "company": "Chainalysis",
-   "location": "United Kingdom",
-   "country": "UK",
+   "title": "Elektrofachkraft - Elektroniker (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Aachen",
+   "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/chainalysis/education-content-developer-united-kingdom-180523",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/elektrofachkraft-elektroniker-aachen-381971",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Eid. anerkannte:r Psychotherapeut:in (a) - Hybrid / Region St. Gallen / Wil (40-100%)",
-   "company": "Oviva",
-   "location": "Remote Switzerland",
-   "country": "Switzerland",
-   "remote": true,
+   "title": "Elektrokonstrukteur (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/oviva/remote-eid-anerkannter-psychotherapeutin-a-hybrid-region-st-gallen-wil-40-100-177559",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/elektrokonstrukteur-munich-91991",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Employé(e) Polyvalent(e) - Saint-Ouen 35h",
+   "company": "Deliveroo",
+   "location": "St Ouen - Palouzié (Editions)",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/deliveroo/employee-polyvalente-saint-ouen-35h-st-ouen-311280",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Engineer, Principal Post-Silicon Validation | 1788",
@@ -980,51 +1090,117 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/sitimecorporation/engineer-principal-post-silicon-validation-1788-227942",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Engineering Manager for Government Solutions (f/m/x)",
-   "company": "LiveEO GmbH",
-   "location": "LiveEO GmbH Berlin Office (Hybrid)",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/engineering-manager-for-government-solutions-liveeo-gmbh-berlin-office-hybrid-112303",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Enterprise Account Executive, Legal",
-   "company": "Alphasense",
-   "location": "London, Greater London",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/alphasense/enterprise-account-executive-legal-london-greater-london-140248",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Executive Assistant to Ex-Co Member (x/f/m)",
-   "company": "Doctolib",
+   "title": "Engineering Manager, Fleet Delivery",
+   "company": "Mistral.ai",
    "location": "Paris",
    "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/executive-assistant-to-ex-co-member-levallois-perret-285118",
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/engineering-manager-fleet-delivery-paris-417561",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Field Engineer (m/w/x)",
-   "company": "Rotzinger Group",
-   "location": "Altendorf, Schwyz, Schweiz",
-   "country": "Europe/Other",
+   "title": "Engineering Manager, Sandbox",
+   "company": "Mistral.ai",
+   "location": "Paris",
+   "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/field-engineer-altendorf-346335",
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/engineering-manager-sandbox-paris-495439",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Enterprise Account Executive",
+   "company": "Avepoint",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/avepoint/enterprise-account-executive-munich-478400",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Enterprise Success Manager, NL (EMEA)",
+   "company": "Mistral.ai",
+   "location": "Amsterdam",
+   "country": "Netherlands",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.nl/jobs/companies/mistralai/enterprise-success-manager-nl-emea-amsterdam-208195",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Entrepreneur in Residence",
+   "company": "The Flex",
+   "location": "London",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/the-flex/entrepreneur-in-residence-london-414917",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Entrepreneur in Residence (EIR)",
+   "company": "The Flex",
+   "location": "London",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/the-flex/entrepreneur-in-residence-eir-london-410263",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Entwicklungsingenieur Konstruktion (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/entwicklungsingenieur-konstruktion-munich-418103",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Expert(e) Métier Paie & DSN",
+   "company": "Alassio",
+   "location": "Paris",
+   "country": "France",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/alassio/experte-metier-paie-dsn-paris-209089",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Field Sales Representative - Amsterdam",
+   "company": "Lightspeedhq",
+   "location": "Amsterdam",
+   "country": "Netherlands",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.nl/jobs/companies/lightspeedhq/field-sales-representative-amsterdam-450304",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Finance Ops",
+   "company": "Inbolt.com",
+   "location": "Paris, France",
+   "country": "France",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/inboltcom/finance-ops-paris-338856",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Forward Deployed Engineer (FDE)",
@@ -1035,51 +1211,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/enterprise-bot/forward-deployed-engineer-fde-zurich-347047",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Forward Deployed Engineer (all genders)",
-   "company": "Lio",
-   "location": "Munich Office",
+   "title": "Founder's Associate (Product)",
+   "company": "Mercura",
+   "location": "Munich",
    "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/lio/forward-deployed-engineer-all-genders-munich-119270",
+   "url": "https://www.arbeitnow.com/jobs/companies/mercura/founders-associate-product-munich-9299",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Forward Deployed Engineer (m/w/d) | AI & Value Creation",
-   "company": "Certania",
-   "location": "München",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/certania/forward-deployed-engineer-ai-value-creation-munchen-12801",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Founding Account Executive (DACH)",
-   "company": "Condukt",
-   "location": "Germany",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-376043",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Founding Account Executive (France)",
-   "company": "Condukt",
-   "location": "Paris",
-   "country": "France",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/condukt/founding-account-executive-france-paris-302474",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Freelance Copywriter",
@@ -1091,18 +1234,7 @@
    "salary": "$20k -$35k",
    "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
    "source": "Remotive",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Freelance Senior RAN Expert, Planning and Optimisation (m/f/d)",
-   "company": "Nc Group",
-   "location": "Düsseldorf",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/nc-group/freelance-senior-ran-expert-planning-and-optimisation-dusseldorf-353784",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Freelance Writer",
@@ -1114,40 +1246,40 @@
    "salary": "$50-$75 /hour",
    "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
    "source": "Remotive",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Fullstack Oder Backend Entwickler:in (M/W/D)",
-   "company": "Rausgegangen GmbH",
-   "location": "Köln",
-   "country": "Germany",
+   "title": "FrontEnd Developer",
+   "company": "Robin Radar",
+   "location": "Delft",
+   "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/fullstack-oder-backend-entwicklerin-koln-106263",
+   "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/frontend-developer-the-hague-374461",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "GTM (DACH)",
-   "company": "Heidi",
-   "location": "Berlin",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/heidi/gtm-dach-berlin-223850",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "GTM System Engineer",
-   "company": "Nivoda",
+   "title": "GM - Buy Side",
+   "company": "tem",
    "location": "United Kingdom",
    "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/gtm-system-engineer-united-kingdom-30812",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tem/gm-buy-side-united-kingdom-114343",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "GM - Sell Side",
+   "company": "tem",
+   "location": "United Kingdom",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tem/gm-sell-side-united-kingdom-76117",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Game Developer - Junior profile (0-2 years experience)",
@@ -1158,18 +1290,29 @@
    "visa": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/game-developer-junior-profile-0-2-years-experience-paris-285066",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Geschäftsführer Segelmacherei (m/w/d) – mit Beteiligungsmöglichkeit",
-   "company": "Valmont Partners",
-   "location": "Kiel",
-   "country": "Europe/Other",
+   "title": "General Manager, New Ventures",
+   "company": "The Flex",
+   "location": "London",
+   "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/valmont-partners/geschaftsfuhrer-segelmacherei-mit-beteiligungsmoglichkeit-kiel-393046",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/the-flex/general-manager-new-ventures-london-109327",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Geschäftskundenberater (m/w/d) in der Bank",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/geschaftskundenberater-in-der-bank-munich-263591",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Graduate Product Manager - Supply Chain",
@@ -1180,7 +1323,62 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/graduate-product-manager-supply-chain-amsterdam-234806",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Growth Engineer",
+   "company": "Neko Health",
+   "location": "London",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/neko-health/growth-engineer-london-34880",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Growth Marketing Manager",
+   "company": "The Flex",
+   "location": "London",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/the-flex/growth-marketing-manager-london-166402",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Growth Marketing Manager, AI Inference",
+   "company": "Nebius",
+   "location": "Berlin",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/nebius/growth-marketing-manager-ai-inference-berlin-21128",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Growth Marketing Manager, AI Inference",
+   "company": "Nebius",
+   "location": "London",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/growth-marketing-manager-ai-inference-london-349472",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Growth Marketing Manager, AI Inference",
+   "company": "Nebius",
+   "location": "Amsterdam",
+   "country": "Netherlands",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/growth-marketing-manager-ai-inference-amsterdam-349990",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Growth Strategy & Ad Monetization Manager",
@@ -1191,7 +1389,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/growth-strategy-ad-monetization-manager-paris-410779",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "HR Medewerker Senior (m/v/x)",
@@ -1202,7 +1400,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/koninklijk-nederlands-lucht-en-ruimtevaartcentrum/hr-medewerker-senior-marknesse-325266",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "HSE Manager (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/hse-manager-munich-63818",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Hardware Electronics Engineer (UAV)",
@@ -1213,7 +1422,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/rnrssolutions/hardware-electronics-engineer-uav-leerdam-324410",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Head of AI - NLP Healthtech",
@@ -1224,73 +1433,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/lifen/head-of-ai-nlp-healthtech-paris-63315",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Head of Data",
-   "company": "Mulberry",
-   "location": "Kensington Office, London",
+   "title": "Head of Growth",
+   "company": "The Flex",
+   "location": "London",
    "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/mulberry/head-of-data-kensington-office-london-312839",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/the-flex/head-of-growth-london-265664",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Head of Finance (m/w/d)",
-   "company": "Rotzinger Group",
-   "location": "Altendorf, Schwyz, Schweiz",
-   "country": "Europe/Other",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/head-of-finance-altendorf-6657",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Head of Project Management (m/w/d)",
-   "company": "Rotzinger Group",
-   "location": "Altendorf, Schwyz, Schweiz",
-   "country": "Europe/Other",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/rotzinger-group/head-of-project-management-altendorf-454242",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Hydrus - Session Director - Swiss German (CH) - V2",
-   "company": "Welo Global",
-   "location": "Zurich, Switzerland",
-   "country": "Switzerland",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/welo-global/hydrus-session-director-swiss-german-ch-v2-zurich-switzerland-485697",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "IT & Security Engineer (Tech Ops)",
-   "company": "Comand Ai",
-   "location": "Paris",
-   "country": "France",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/comand-ai/it-security-engineer-tech-ops-paris-57390",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "IT Security Engineer (m/w/d)",
-   "company": "Ubica Robotics",
-   "location": "Bremen",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/ubica-robotics/it-security-engineer-bremen-117221",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "IT Solution Architect",
@@ -1301,18 +1455,62 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/it-solution-architect-bern-141955",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "IT-Systemadministrator (m/w/d) Reinert",
-   "company": "Ritter von Gral GmbH",
-   "location": "Homeoffice",
-   "country": "Europe/Other",
-   "remote": true,
+   "title": "IT Support Specialist 2nd Level (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/ritter-von-gral-gmbh/remote-it-systemadministrator-reinert-cottbus-360074",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-support-specialist-2nd-level-munich-110664",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "IT System Engineer (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Augsburg",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-system-engineer-augsburg-30027",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "IT-Anforderungsanalyst (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Bonn",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-anforderungsanalyst-bonn-307294",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "IT-Manager Vertrags- und Providermanagement (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Cologne",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-manager-vertrags-und-providermanagement-cologne-194930",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "IT-Systemadministrator (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-systemadministrator-munich-207283",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Image Processing Intern: AI-Assisted Tools for CalVal",
@@ -1323,7 +1521,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/image-processing-intern-ai-assisted-tools-for-calval-toulouse-occitanie-474174",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Implementation Manager - Bilingual",
+   "company": "Benchling",
+   "location": "Zurich, Switzerland",
+   "country": "Switzerland",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/benchling/implementation-manager-bilingual-zurich-218942",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Inbound Account Executive SMB - Italian speaker",
@@ -1334,7 +1543,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/alma/inbound-account-executive-smb-italian-speaker-paris-222302",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Infrastructure Solution Architect, Amsterdam",
+   "company": "Mistral.ai",
+   "location": "Amsterdam",
+   "country": "Netherlands",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.nl/jobs/companies/mistralai/infrastructure-solution-architect-amsterdam-253583",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Ingénieur Avionique Senior (EASA B2) - Maintenance en Base",
@@ -1345,7 +1565,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/ingenieur-avionique-senior-easa-b2-maintenance-en-base-basel-452048",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Ingénieur Aéronautique (EASA B1) - Maintenance en Base",
@@ -1356,18 +1576,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/ingenieur-aeronautique-easa-b1-maintenance-en-base-basel-491491",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Ingénieur Senior en Conception Mécanique",
-   "company": "OnTarget Communications",
-   "location": "Aix-en-Provence, Provence-Alpes-Côte-d’Azur, France",
+   "title": "Ingénieur(e) Paramétrage Paie",
+   "company": "Alassio",
+   "location": "Paris",
    "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/ingenieur-senior-en-conception-mecanique-aix-en-provence-464596",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alassio/ingenieure-parametrage-paie-paris-220396",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Inside Sales Contractor",
@@ -1379,18 +1599,7 @@
    "salary": "OTE $25k - $35k",
    "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
    "source": "Remotive",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Installationskoordinator",
-   "company": "DeWarmte",
-   "location": "Düsseldorf",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/dewarmte/installationskoordinator-dusseldorf-422950",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Insurance Product Manager / Underwriter, Europe (P&C)",
@@ -1401,7 +1610,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/insify/insurance-product-manager-underwriter-europe-pc-amsterdam-129297",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "IoT Embedded Systems Engineer",
@@ -1412,128 +1621,117 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-149134",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit",
-   "company": "VanSprint GmbH",
-   "location": "Darmstadt",
-   "country": "Europe/Other",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Junior Beheerder DevOps",
-   "company": "The Trainee Company",
-   "location": "Assen, Drenthe, Nederland",
-   "country": "Europe/Other",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-beheerder-devops-assen-311846",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Junior Data Engineer",
-   "company": "The Trainee Company",
-   "location": "Drachten, Friesland, Nederland",
-   "country": "Europe/Other",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-data-engineer-drachten-331131",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Junior Financieel Adviseur - Publieke Sector",
-   "company": "The Trainee Company",
-   "location": "Oldenzaal, Overijssel, Nederland",
-   "country": "Europe/Other",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-financieel-adviseur-publieke-sector-oldenzaal-310778",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Junior Platform Engineer",
-   "company": "The Trainee Company",
-   "location": "Den Haag, Zuid-Holland, Nederland",
-   "country": "Europe/Other",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-platform-engineer-den-haag-258689",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Junior Retail Operations & Analytics Manager (all genders)",
-   "company": "Westwing Group SE",
-   "location": "Munich Office",
+   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
    "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/westwing-group-se/junior-retail-operations-analytics-manager-all-genders-munich-office-439591",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-479298",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Junior Solution Architect",
-   "company": "The Trainee Company",
-   "location": "Assen, Drenthe, Nederland",
+   "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Mülheim",
    "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-solution-architect-assen-331243",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-11940",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Junior Specialist Informatiebeveiliging",
-   "company": "The Trainee Company",
-   "location": "Assen, Drenthe, Nederland",
-   "country": "Europe/Other",
+   "title": "Junior Consultant Digitalisierung – für Berufseinsteiger & Quereinsteiger (m/w/d)",
+   "company": "Digitalagentur1 GmbH",
+   "location": "Aichach, Bayern, Deutschland",
+   "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/junior-specialist-informatiebeveiliging-assen-288350",
+   "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/junior-consultant-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-234038",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Junior System Engineer",
-   "company": "The Trainee Company",
-   "location": "Werken op afstand",
-   "country": "Europe/Other",
+   "title": "Konstrukteur Maschinenbau (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/konstrukteur-maschinenbau-munich-41721",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Kosmetikerin / MFA / Laserspezialistin (m/w/d)",
+   "company": "Daphne Laser Skincare GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/daphne-laser-skincare-gmbh/kosmetikerin-mfa-laserspezialistin-munich-26244",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Lead Consultant Cyber Security (m/w/d)",
+   "company": "Jamorie Consulting GmbH",
+   "location": "Berlin",
+   "country": "Germany",
    "remote": true,
    "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/remote-junior-system-engineer-apeldoorn-191996",
+   "url": "https://www.arbeitnow.com/jobs/companies/jamorie-consulting-gmbh/lead-consultant-cyber-security-berlin-425697",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "KI-Entwickler & Automation Engineer (m/w/d)",
-   "company": "NXTGEN Athlete GmbH",
-   "location": "Frankfurt am Main",
-   "country": "Germany",
+   "title": "Lead Group Internal Auditor Banking",
+   "company": "coni+partner AG",
+   "location": "Zürich",
+   "country": "Switzerland",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/nxtgen-athlete-gmbh/ki-entwickler-automation-engineer-frankfurt-am-main-440681",
+   "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/lead-group-internal-auditor-banking-zurich-363883",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "KYC/KYB Analyst",
-   "company": "Qonto",
-   "location": "Paris, France",
+   "title": "Lead Internal Auditor Asset Management",
+   "company": "coni+partner AG",
+   "location": "Zürich",
+   "country": "Switzerland",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/lead-internal-auditor-asset-management-zurich-32112",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Lead Konzen-Revisor Privatbank",
+   "company": "coni+partner AG",
+   "location": "Zürich",
+   "country": "Switzerland",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/lead-konzen-revisor-privatbank-zurich-122757",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Lead Support Paie & DSN",
+   "company": "Alassio",
+   "location": "Paris",
    "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/qonto/kyc-kyb-analyst-paris-261783",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alassio/lead-support-paie-dsn-paris-114046",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "M365 Operations & Support Engineer (Bern/Zürich/hybrid) 60-100%",
@@ -1544,7 +1742,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/epic-fusion-ag/m365-operations-support-engineer-bern-zurich-hybrid-60-100-204783",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "M365 Workplace Engineer (Zürich/Bern/hybrid) 70-100%",
@@ -1555,29 +1753,40 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/epic-fusion-ag/m365-workplace-engineer-zurich-bern-hybrid-70-100-zurich-flughafen-262223",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Machine Learning Engineer Intern (x/f/m)",
-   "company": "Doctolib",
-   "location": "Paris",
-   "country": "France",
+   "title": "Machine Learning Engineer",
+   "company": "Janestreet",
+   "location": "London",
+   "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/machine-learning-engineer-intern-levallois-perret-127935",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/machine-learning-engineer-london-494250",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Marketing Assistant",
-   "company": "Lever Implementation Training Environment",
-   "location": "Paris, France",
-   "country": "France",
+   "title": "Manager Investor and Tax Reporting / FATCA & CRS",
+   "company": "coni+partner AG",
+   "location": "London",
+   "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/lever-implementation-training-environment/marketing-assistant-paris-france-307644",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/conipartner-ag/manager-investor-and-tax-reporting-fatca-crs-london-297426",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Mechanical engineering / Composite Structures internship (m/f/d)",
+   "company": "Stealthrocketrystartup",
+   "location": "Germany",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/mechanical-engineering-composite-structures-internship-germany-447891",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Microsoft Cloud & Infrastructure Architect",
@@ -1588,18 +1797,51 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/microsoft-cloud-infrastructure-architect-zurich-87223",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Modelling Resident",
-   "company": "Adaption",
-   "location": "United Kingdom",
+   "title": "Mid-Market Account Executive",
+   "company": "Avepoint",
+   "location": "London",
    "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/adaption/modelling-resident-london-327807",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/avepoint/mid-market-account-executive-london-222365",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Mission Operations Manager",
+   "company": "Se3",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/se3/mission-operations-manager-munich-126942",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Mitarbeiter Valuation und Performance PE Fonds",
+   "company": "coni+partner AG",
+   "location": "Zürich",
+   "country": "Switzerland",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/mitarbeiter-valuation-und-performance-pe-fonds-zurich-400863",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Model-Based Systems Engineer",
+   "company": "Quantware",
+   "location": "Delft",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.nl/jobs/companies/quantware/model-based-systems-engineer-delft-476293",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Move to New Zealand - Senior Software Engineer",
@@ -1610,7 +1852,73 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/propellerhead/move-to-new-zealand-senior-software-engineer-amsterdam-430820",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "MÜNCHEN - Kundenservice & Station Allrounder (m/w/d)",
+   "company": "Roadsurfer",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/munchen-kundenservice-station-allrounder-munich-385534",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "MÜNCHEN - Station Service Specialist (m/w/d)",
+   "company": "Roadsurfer",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/munchen-station-service-specialist-munich-28725",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Nachhaltigkeitsmanager (m/w/d) Leipzig",
+   "company": "MY Humancapital GmbH",
+   "location": "Leipzig",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/nachhaltigkeitsmanager-leipzig-315613",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Navigation Engineer (Precise Navigation)",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "country": "France",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/navigation-engineer-precise-navigation-paris-317112",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "NÜRNBERG - (Junior) Fleet Care Manager (m/w/d)",
+   "company": "Roadsurfer",
+   "location": "Nürnberg",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-junior-fleet-care-manager-furth-274689",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "NÜRNBERG - (Junior) Fuhrparkleiter (m/w/d)",
+   "company": "Roadsurfer",
+   "location": "Nürnberg",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-junior-fuhrparkleiter-furth-145906",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Onboard Software Engineer - Hyperdrive",
@@ -1621,7 +1929,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/onboard-software-engineer-hyperdrive-toulouse-occitanie-122186",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Onboard Software Engineer - Peripheral Services",
@@ -1632,139 +1940,51 @@
    "visa": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/onboard-software-engineer-peripheral-services-toulouse-occitanie-226814",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Operation Leader - Data & AI Platform",
-   "company": "Junior Data Scientist - Downstream Demand Forecast - Value Chain ...",
-   "location": "Paris, Paris; Villeneuve-d'Ascq, Nord",
-   "country": "France",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/operation-leader-data-ai-platform-paris-paris-villeneuve-dascq-nord-107521",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Operation Leader - Data & AI Platform",
-   "company": "Decathlontechnology",
-   "location": "Paris, Paris; Villeneuve-d'Ascq, Nord",
-   "country": "France",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/operation-leader-data-ai-platform-paris-paris-villeneuve-dascq-nord-345451",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Paid Social (META & TikTok Ads) - Senior Performance Marketing Manager - eCommerce / Online Marketing (m/w/d)",
-   "company": "Rosental Organics GmbH",
-   "location": "Berlin, Berlin, Deutschland",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/rosental-organics-gmbh/paid-social-meta-tiktok-ads-senior-performance-marketing-manager-ecommerce-online-marketing-berlin-221984",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Platform Engineer",
-   "company": "Hiverge",
-   "location": "Cambridge",
+   "title": "Partnerships Manager",
+   "company": "Isometric",
+   "location": "London",
    "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hiverge/platform-engineer-cambridge-174254",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/isometric/partnerships-manager-london-169050",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Platform Engineer – Open Source Cloud Infrastructure (m/f/d)",
-   "company": "Omniit",
-   "location": "Germany",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/omniit/platform-engineer-open-source-cloud-infrastructure-germany-336080",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Post-doctorante ou Post-doctorant en transmission et détection sur fibres à cœurs creux - CDD de 18 mois",
-   "company": "Institut Mines-Télécom",
-   "location": "Palaiseau, Île-de-France, France",
+   "title": "People Ops - Intern",
+   "company": "Scoreplay",
+   "location": "Paris office",
    "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/post-doctorante-ou-post-doctorant-en-transmission-et-detection-sur-fibres-a-coeurs-creux-cdd-de-18-mois-palaiseau-87359",
+   "url": "https://www.arbeitnow.fr/jobs/companies/scoreplay/people-ops-intern-paris-202012",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Praktikant*in Digital Content - Wachstum & Kommerzialisierung",
-   "company": "Deutscher Fußball-Bund",
-   "location": "Frankfurt am Main",
+   "title": "Personalreferent HR Administration & Arbeitnehmerüberlassung (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
    "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/deutscher-fussball-bund/praktikantin-digital-content-wachstum-kommerzialisierung-frankfurt-am-main-169870",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/personalreferent-hr-administration-arbeitnehmeruberlassung-munich-185885",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Praktikant*in Digital Content - Wettbewerbe & Ligen/Nationalmannschaften",
-   "company": "Deutscher Fußball-Bund",
-   "location": "Frankfurt am Main",
-   "country": "Germany",
+   "title": "Personalreferent HR Administration (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Kassel",
+   "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/deutscher-fussball-bund/praktikantin-digital-content-wettbewerbe-ligen-nationalmannschaften-frankfurt-am-main-118375",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/personalreferent-hr-administration-kassel-458467",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Praktikant*in Frauen- und Mädchenfußball",
-   "company": "Deutscher Fußball-Bund",
-   "location": "Frankfurt am Main",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/deutscher-fussball-bund/praktikantin-frauen-und-madchenfussball-frankfurt-am-main-200362",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Praktikant*in Schiedsrichter*innen",
-   "company": "Deutscher Fußball-Bund",
-   "location": "Frankfurt am Main",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/deutscher-fussball-bund/praktikantin-schiedsrichterinnen-frankfurt-am-main-336059",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Praktikant*in Strategische Projekte Sport",
-   "company": "Deutscher Fußball-Bund",
-   "location": "Frankfurt am Main",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/deutscher-fussball-bund/praktikantin-strategische-projekte-sport-frankfurt-am-main-12195",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Praktikant*in Zulassungsverfahren / Stadion & Infrastruktur",
-   "company": "Deutscher Fußball-Bund",
-   "location": "Frankfurt am Main",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/deutscher-fussball-bund/praktikantin-zulassungsverfahren-stadion-infrastruktur-frankfurt-am-main-460658",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Praktikum Projektleitung Marketing/Kommunikation",
@@ -1775,62 +1995,40 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/pulscom/praktikum-projektleitung-marketing-kommunikation-rotkreuz-248339",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Principal Engineer ERP (all genders)",
-   "company": "Westwing Group SE",
-   "location": "Munich Office",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/westwing-group-se/principal-engineer-erp-all-genders-munich-office-38840",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Principal Hardware System Test Engineer",
-   "company": "Graphcore",
-   "location": "Bristol; Cambridge",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/principal-hardware-system-test-engineer-bristol-cambridge-284994",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Principal Product Manager, Acute Care CT",
-   "company": "DeepHealth",
-   "location": "Paris, Île-de-France, France",
-   "country": "France",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/deephealth/principal-product-manager-acute-care-ct-paris-228836",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Product Design Director - Patient (x/f/m)",
-   "company": "Doctolib",
-   "location": "Paris",
-   "country": "France",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/product-design-director-patient-levallois-perret-369701",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Product Manager - Field Service Management (SaaS)",
-   "company": "Joblogic",
-   "location": "",
+   "title": "Private Banking Berater (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Ulm",
    "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/joblogic/product-manager-field-service-management-saas-298192",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/private-banking-berater-ulm-7784",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Letly",
+   "location": "London",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/letly/product-designer-london-50548",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Product Manager – Agent Experience ( Français/ Anglais)",
+   "company": "Kaluza",
+   "location": "Paris, France",
+   "country": "France",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-agent-experience-francais-anglais-paris-373263",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Product Manager, Customer App & Account Portal",
@@ -1841,29 +2039,95 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/dewarmte/product-manager-customer-app-account-portal-the-hague-207276",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Product Marketing Manager - Enterprise",
-   "company": "Hcompany",
-   "location": "Hybrid Paris",
+   "title": "Product Marketing Lead",
+   "company": "Cuspai",
+   "location": "London, UK",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cuspai/product-marketing-lead-london-4281",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Product Security Engineer",
+   "company": "Orbital",
+   "location": "London",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/orbital/product-security-engineer-london-337593",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Product Support & Enablement Lead",
+   "company": "Mistral.ai",
+   "location": "Paris",
    "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/hcompany/product-marketing-manager-enterprise-paris-407792",
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/product-support-enablement-lead-paris-18891",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Public Policy & Government Affairs Senior Manager — EU",
-   "company": "Weride",
-   "location": "Europe",
+   "title": "Projektleiter Elektrotechnik (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/projektleiter-elektrotechnik-munich-31198",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Projektleiter Hochbau (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/projektleiter-hochbau-munich-243672",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Projektmanager Finanzwesen SAP (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/projektmanager-finanzwesen-sap-munich-161583",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Prozessingenieur (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Dresden",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-dresden-406178",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Prozessingenieur (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Pfaffenhofen an der Ilm",
    "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/weride/public-policy-government-affairs-senior-manager-eu-europe-405436",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/prozessingenieur-pfaffenhofen-an-der-ilm-458583",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Python Software Engineer - Product team",
@@ -1874,18 +2138,29 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/channable/python-software-engineer-product-team-utrecht-262086",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
-   "company": "Timetoact Group",
-   "location": "Köln",
-   "country": "Germany",
-   "remote": true,
+   "title": "Quantum Processor Development Lead",
+   "company": "Quantware",
+   "location": "Delft",
+   "country": "Europe/Other",
+   "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
+   "url": "https://www.arbeitnow.nl/jobs/companies/quantware/quantum-processor-development-lead-delft-230735",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "RAMS-Manager (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Bonn",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/rams-manager-bonn-426676",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "RF Systems Engineer",
@@ -1896,18 +2171,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/rf-systems-engineer-toulouse-occitanie-406148",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Regional Sales Director",
-   "company": "Chainalysis",
-   "location": "London",
-   "country": "UK",
+   "title": "Recruiter (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/chainalysis/regional-sales-director-london-332696",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/recruiter-munich-323080",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Relentlessly Curious Payments Operations Specialist",
@@ -1919,7 +2194,7 @@
    "salary": "$75k - $95k",
    "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
    "source": "Remotive",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in",
@@ -1930,7 +2205,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/homeofficeclubch/remote-job-homeoffice-job-als-social-media-und-promo-mitarbeiter-in-zurich-314260",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Remote Office Assistant",
@@ -1942,29 +2217,40 @@
    "salary": "$35,3k- $52k",
    "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
    "source": "Remotive",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Remote Software Support (m/w/d)",
-   "company": "Ubica Robotics",
-   "location": "Bremen",
-   "country": "Germany",
-   "remote": true,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/ubica-robotics/remote-software-support-bremen-419106",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Responsable d'activité Sites et Sols Pollués F/H",
-   "company": "Groupe Fondasol",
-   "location": "Marseille, Provence-Alpes-Côte d'Azur, France",
+   "title": "Research Engineer - Tokenizer & Protocols",
+   "company": "Mistral.ai",
+   "location": "Paris",
    "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/responsable-dactivite-sites-et-sols-pollues-f-h-marseille-103815",
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/research-engineer-tokenizer-protocols-paris-194",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Robotics Software Engineer – Perception & Autonomy",
+   "company": "Kestling",
+   "location": "Füllinsdorf",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/kestling/robotics-software-engineer-perception-autonomy-fullinsdorf-345963",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "SAP HCM Consultant (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sap-hcm-consultant-munich-415650",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "SAP S/4HANA Solution Architect – Logistics",
@@ -1975,7 +2261,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/sap-s-4hana-solution-architect-logistics-zurich-44379",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "SAP SuccessFactors Berater (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sap-successfactors-berater-munich-433150",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "SEO Specialist",
@@ -1986,7 +2283,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/transperfect/remote-seo-specialist-zurich-90621",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "SEO Specialist",
@@ -1997,7 +2294,40 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/transperfect/remote-seo-specialist-zurich-454029",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "SMB Account Executive",
+   "company": "Dandy",
+   "location": "Germany - Berlin",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/dandy/smb-account-executive-berlin-25290",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "SMB Account Executive",
+   "company": "Benchling",
+   "location": "Zurich, Switzerland",
+   "country": "Switzerland",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.ch/jobs/companies/benchling/smb-account-executive-zurich-121571",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "SPA Praticien / Esthéticien - Saison Hiver 2026/2027 H/F",
+   "company": "Groupe TPI",
+   "location": "Val-Cenis",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/groupe-tpi/spa-praticien-estheticien-saison-hiver-2026-2027-h-f-val-cenis-206995",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Sales Administraion Manager / ADV Sénior",
@@ -2008,7 +2338,29 @@
    "visa": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/lifen/sales-administraion-manager-adv-senior-paris-460989",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Sales Development Representative",
+   "company": "Lightspeedhq",
+   "location": "Amsterdam",
+   "country": "Netherlands",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.nl/jobs/companies/lightspeedhq/sales-development-representative-amsterdam-292196",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Sales Development Representative (SDR)",
+   "company": "Upguard",
+   "location": "London",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/upguard/sales-development-representative-sdr-london-250383",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Sales Development Representative (all genders) - Switzerland",
@@ -2019,18 +2371,51 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/wemolo/sales-development-representative-all-genders-switzerland-zurich-189537",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Salesforce Developer",
-   "company": "Nivoda",
-   "location": "United Kingdom",
-   "country": "UK",
+   "title": "Sales Engineering Manager (Northern Europe & DACH)",
+   "company": "LangChain",
+   "location": "Amsterdam",
+   "country": "Netherlands",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/salesforce-developer-united-kingdom-383470",
+   "url": "https://www.arbeitnow.nl/jobs/companies/langchain/sales-engineering-manager-northern-europe-dach-amsterdam-317918",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Sales Manager (m/w/d) - Technischer Vertrieb",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sales-manager-technischer-vertrieb-munich-423827",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Sales Manager im Außendienst (m/w/d) 100% Remote",
+   "company": "MY Humancapital GmbH",
+   "location": "Stuttgart",
+   "country": "Germany",
+   "remote": true,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sales-manager-im-aussendienst-100-remote-stuttgart-335741",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Security Engineer",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "country": "France",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/security-engineer-paris-472743",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Security Engineer",
@@ -2041,7 +2426,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/signalfisher/security-engineer-zurich-98080",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Senior .NET Developer",
@@ -2052,73 +2437,73 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-net-developer-luzern-27775",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior AI Partner Success Manager",
-   "company": "Vier",
-   "location": "Hannover",
+   "title": "Senior AI Deployment Strategist",
+   "company": "Mistral.ai",
+   "location": "Munich",
    "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/vier/senior-ai-partner-success-manager-hannover-372478",
+   "url": "https://www.arbeitnow.com/jobs/companies/mistralai/senior-ai-deployment-strategist-munich-437798",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior AI Sales Manager (*gn)",
-   "company": "Vier",
-   "location": "Hannover",
-   "country": "Germany",
+   "title": "Senior AI Deployment Strategist",
+   "company": "Mistral.ai",
+   "location": "London",
+   "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/vier/senior-ai-sales-manager-gn-hannover-200872",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/senior-ai-deployment-strategist-london-194915",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Account Manager (all genders)",
-   "company": "Scholz Friends",
-   "location": "Hamburg",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/scholz-friends/senior-account-manager-all-genders-hamburg-198422",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Account Manager Digital (m/w/d)",
-   "company": "Scholz Friends",
-   "location": "Hamburg - dbn",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/scholz-friends/senior-account-manager-digital-hamburg-dbn-381401",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Accountant (m/w/d) - Finanzbuchhaltung und Abschluss",
-   "company": "Edurino GmbH",
-   "location": "München",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/edurino-gmbh/senior-accountant-finanzbuchhaltung-und-abschluss-munchen-6987",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Agents Platform Engineer (x/f/m)",
-   "company": "Doctolib",
+   "title": "Senior AI Deployment Strategist",
+   "company": "Mistral.ai",
    "location": "Paris",
    "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-agents-platform-engineer-levallois-perret-295335",
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/senior-ai-deployment-strategist-paris-298022",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Senior Account Associate - Promotional Medical Education",
+   "company": "Realchemistry",
+   "location": "",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/realchemistry/senior-account-associate-promotional-medical-education-97119",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Senior Account Executive",
+   "company": "Avepoint",
+   "location": "London",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/avepoint/senior-account-executive-london-405271",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Senior Account Executive - UK&I",
+   "company": "nice",
+   "location": "",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/senior-account-executive-uki-420061",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Senior Airspace Engineer",
@@ -2129,95 +2514,95 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/electraaero/senior-airspace-engineer-olten-solothurn-404147",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Backend Developer",
-   "company": "Alohi",
-   "location": "Geneva",
-   "country": "Switzerland",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.ch/jobs/companies/alohi/senior-backend-developer-geneva-479581",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Backend Engineer",
-   "company": "Harmonic Security Inc",
-   "location": "London, England - Hybrid",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/harmonic-security-inc/senior-backend-engineer-london-204897",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Business Development Manager – Public Sector",
-   "company": "Constellrgmbh",
-   "location": "Berlin; Freiburg",
+   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Berlin",
    "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/constellrgmbh/senior-business-development-manager-public-sector-berlin-freiburg-238707",
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-428523",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Communications & Event Manager (m/w/d) – International Partnerships",
-   "company": "UnternehmerTUM gGmbH",
-   "location": "München Kreativquartier",
+   "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
+   "company": "Lionflence",
+   "location": "Mülheim",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-303921",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Senior Backend Engineer - Search Features & APIs (SABR)",
+   "company": "Constructor",
+   "location": "Remote",
+   "country": "Europe/Other",
+   "remote": true,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-backend-engineer-search-features-apis-sabr-munich-70359",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Senior Business Development Specialist",
+   "company": "Exotec",
+   "location": "Munich, Germany",
    "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/unternehmertum-ggmbh/senior-communications-event-manager-international-partnerships-munchen-kreativquartier-474078",
+   "url": "https://www.arbeitnow.com/jobs/companies/exotec/senior-business-development-specialist-munich-475560",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Data Insights Consultant",
-   "company": "Map",
+   "title": "Senior Clinical Research Associate",
+   "company": "Precisionmedicinegroup",
+   "location": "Remote",
+   "country": "Europe/Other",
+   "remote": true,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/precisionmedicinegroup/remote-senior-clinical-research-associate-193802",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Senior Cloud Engineer I",
+   "company": "Checkout.com",
    "location": "London",
    "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/map/senior-data-insights-consultant-london-318356",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/senior-cloud-engineer-i-london-336544",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Demand Generation Manager (m/f/d)",
-   "company": "Checkmk GmbH",
-   "location": "Hybrid",
+   "title": "Senior Commercial Program Manager (m/f/d)",
+   "company": "autoscout24",
+   "location": "",
    "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/checkmk-gmbh/senior-demand-generation-manager-hybrid-199885",
+   "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-commercial-program-manager-439569",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior DevOps Engineer (m/w/d)",
-   "company": "VanSprint GmbH",
-   "location": "Darmstadt",
-   "country": "Europe/Other",
+   "title": "Senior Data Scientist, Analytics (Risk & Payments)",
+   "company": "Airwallex",
+   "location": "UK - London",
+   "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/devops-engineer-darmstadt-43152",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/senior-data-scientist-analytics-risk-payments-london-375073",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior DevSecOps Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "location": "Nürnberg, Mittelfranken, Bayern, Deutschland",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-470639",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Senior Director, Head of Quality & Responsible Person for Infigratinib, International",
@@ -2228,172 +2613,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/bridgebio/senior-director-head-of-quality-responsible-person-for-infigratinib-international-439968",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Embedded Software Engineer",
-   "company": "CesiumAstro",
-   "location": "Munich, Germany",
-   "country": "Germany",
+   "title": "Senior Group Internal Auditor Private Banking",
+   "company": "coni+partner AG",
+   "location": "Zürich",
+   "country": "Switzerland",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-embedded-software-engineer-munich-germany-359430",
+   "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/senior-group-internal-auditor-private-banking-zurich-496067",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Entwickler Business Central (w/m/d)",
-   "company": "Calumet",
-   "location": "Hamburg - Office",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/calumet/senior-entwickler-business-central-hamburg-office-307376",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Finance Controller EMEA (m/f/d)",
-   "company": "Ecovacs Europe Gmbh",
-   "location": "Düsseldorf",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/ecovacs-europe-gmbh/senior-finance-controller-emea-dusseldorf-48021",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Forward-Deployed Engineer - EMEA (France)",
-   "company": "Clickhouse",
-   "location": "France",
-   "country": "France",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/clickhouse/senior-forward-deployed-engineer-emea-france-paris-65203",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Frontend Engineer",
-   "company": "Almedia",
-   "location": "Berlin",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/almedia/senior-frontend-engineer-berlin-79488",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Full Stack Engineer with German (f/m/x) - Government Solutions",
-   "company": "LiveEO GmbH",
-   "location": "LiveEO GmbH Berlin Office (Hybrid)",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-full-stack-engineer-with-german-government-solutions-liveeo-gmbh-berlin-office-hybrid-284821",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior GCA Infrastructure Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "location": "Homeoffice",
-   "country": "Europe/Other",
-   "remote": true,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-66362",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior General Ledger Accountant (m/f/d)",
-   "company": "Ecovacs Europe Gmbh",
-   "location": "Düsseldorf",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/ecovacs-europe-gmbh/senior-general-ledger-accountant-dusseldorf-398056",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Geospatial Data Engineer - Government Solutions (f/m/x)",
-   "company": "LiveEO GmbH",
-   "location": "LiveEO GmbH Berlin Office (Hybrid)",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-geospatial-data-engineer-government-solutions-liveeo-gmbh-berlin-office-hybrid-450794",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Growth Product Analyst",
-   "company": "Numan",
-   "location": "London",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/numan/senior-growth-product-analyst-london-293396",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior IA Inference Engineer (x/f/m)",
-   "company": "Doctolib",
-   "location": "Paris",
-   "country": "France",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-ia-inference-engineer-levallois-perret-384250",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior IT Sales Manager mit Fokus auf SAP-Integration (m/w/d)",
-   "company": "Quibiq",
-   "location": "Hamburg",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/quibiq/senior-it-sales-manager-mit-fokus-auf-sap-integration-hamburg-219317",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior IT Systems Engineer",
-   "company": "Emma – The Sleep Company",
-   "location": "Frankfurt",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/emma-the-sleep-company/senior-it-systems-engineer-frankfurt-243120",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior IT-Consultant (m/w/d) – IT-Operations, IT-Sicherheit und Infrastruktur",
-   "company": "Crowe Bpg",
-   "location": "Düsseldorf",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/crowe-bpg/senior-it-consultant-it-operations-it-sicherheit-und-infrastruktur-dusseldorf-235147",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Implementation Engineer",
-   "company": "Heidi",
-   "location": "London",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/heidi/senior-implementation-engineer-london-148192",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Senior Infrastructure Engineer",
@@ -2404,7 +2635,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-infrastructure-engineer-bern-144629",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Senior Java Developer (Performance Focused)",
@@ -2415,29 +2646,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-java-developer-performance-focused-zurich-33443",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-   "company": "Elastic",
-   "location": "",
-   "country": "Europe/Other",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/senior-java-engineer-distributed-systems-serverless-elasticsearch-375930",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Java Fullstack Developer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "location": "Hamburg, Hamburg, Deutschland",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-484621",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Senior Java/Angular Engineer",
@@ -2448,51 +2657,29 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-java-angular-engineer-zurich-335375",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior ML Engineer (f/m/x) - Computer Vision and Vision-Language Models for Earth Observation",
-   "company": "LiveEO GmbH",
-   "location": "LiveEO GmbH Berlin Office (Hybrid)",
-   "country": "Germany",
+   "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
+   "company": "Nebius",
+   "location": "London",
+   "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/liveeo-gmbh/senior-ml-engineer-computer-vision-and-vision-language-models-for-earth-observation-liveeo-gmbh-berlin-office-hybrid-59236",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-machine-learning-engineer-llm-inference-optimization-london-1342",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Machine Learning Engineer - Applied AI & LLMs (x/f/m)",
-   "company": "Doctolib",
-   "location": "Paris",
-   "country": "France",
+   "title": "Senior Mechanical Systems Test Engineer (all genders)",
+   "company": "væridion",
+   "location": "EDMO Manufacturing & Testing Facility",
+   "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-machine-learning-engineer-applied-ai-llms-levallois-perret-133050",
+   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-mechanical-systems-test-engineer-all-genders-munich-417737",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Manager Strategic Partnerships (m/w/d)",
-   "company": "Tablemedia",
-   "location": "Berlin",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/tablemedia/senior-manager-strategic-partnerships-berlin-180308",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Manager*in Nationalmannschaften & Talentförderung",
-   "company": "Deutscher Fußball-Bund",
-   "location": "Frankfurt am Main",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/deutscher-fussball-bund/senior-managerin-nationalmannschaften-talentforderung-frankfurt-am-main-189519",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Senior Medewerker Finance & Accounting",
@@ -2503,7 +2690,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/normec-foodcare-nl/senior-medewerker-finance-accounting-utrecht-112600",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Senior Medewerker Services & Collections",
@@ -2514,40 +2701,29 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/hiltermann-lease-bv/senior-medewerker-services-collections-hoofddorp-378605",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Media Consultant (Mensch) Finance",
-   "company": "wppmedia",
-   "location": "Frankfurt",
+   "title": "Senior Mid-Market Account Executive",
+   "company": "Avepoint",
+   "location": "Munich",
    "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-media-consultant-mensch-finance-frankfurt-287372",
+   "url": "https://www.arbeitnow.com/jobs/companies/avepoint/senior-mid-market-account-executive-munich-441597",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Medical Writer",
-   "company": "Wundermanthompson",
-   "location": "London",
-   "country": "UK",
+   "title": "Senior Motion Planning Engineer – Autonomous Driving, Land Domain (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching, Bayern, Germany",
+   "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/senior-medical-writer-london-180849",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-motion-planning-engineer-autonomous-driving-land-domain-gilching-174218",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior National Account Manager",
-   "company": "Deliveroo ",
-   "location": "London, England, United Kingdom",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/senior-national-account-manager-london-345767",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Senior Network Engineer",
@@ -2558,7 +2734,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-network-engineer-zurich-309681",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Senior Network Engineer",
@@ -2569,117 +2745,51 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-network-engineer-luzern-118434",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Operations Controller (f/m/d)",
-   "company": "Chrono24",
-   "location": "Karlsruhe",
+   "title": "Senior Operations & Automation Associate",
+   "company": "Nous",
+   "location": "Nous HQ",
    "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/chrono24/senior-operations-controller-karlsruhe-39076",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nous/senior-operations-automation-associate-london-294308",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Performance Marketing & AI Transformation Manager (all genders)",
-   "company": "Westwing Group SE",
-   "location": "Munich Office",
+   "title": "Senior Product Designer (m/f/d) - AI healthtech",
+   "company": "Voize",
+   "location": "Berlin",
    "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/westwing-group-se/senior-performance-marketing-ai-transformation-manager-all-genders-munich-office-344621",
+   "url": "https://www.arbeitnow.com/jobs/companies/voize/senior-product-designer-ai-healthtech-berlin-364022",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Planungsingenieur KIB (all genders)",
-   "company": "Gfk Ingenieure Gmbh",
-   "location": "Düsseldorf",
-   "country": "Germany",
-   "remote": false,
+   "title": "Senior Product Engineer (m/f/x)",
+   "company": "Makersite GmbH",
+   "location": "Remote job",
+   "country": "Europe/Other",
+   "remote": true,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/gfk-ingenieure-gmbh/senior-planungsingenieur-kib-all-genders-dusseldorf-284890",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-108121",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Planungsingenieur Oberleitungsanlagen (all genders)",
-   "company": "Gfk Ingenieure Gmbh",
-   "location": "Hannover",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/gfk-ingenieure-gmbh/senior-planungsingenieur-oberleitungsanlagen-all-genders-hannover-311944",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Product Designer",
-   "company": "Duffel",
-   "location": "London, United Kingdom",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/duffel/senior-product-designer-london-174579",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Product Designer",
-   "company": "9Fin",
+   "title": "Senior Product Marketing Manager, Growth",
+   "company": "Mistral.ai",
    "location": "London",
    "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/9fin/senior-product-designer-london-46780",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/senior-product-marketing-manager-growth-london-172063",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Product Designer",
-   "company": "Didomi",
-   "location": "Paris,France",
-   "country": "France",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/didomi/senior-product-designer-parisfrance-321472",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Product Engineer, UK",
-   "company": "Partly.com",
-   "location": "London",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/partlycom/senior-product-engineer-uk-london-118775",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Product Manager (Platform & Developer Experience)",
-   "company": "9Fin",
-   "location": "London",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/9fin/senior-product-manager-platform-developer-experience-london-39906",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Product Manager (m/w/d) Hörspiele & Family Entertainment",
-   "company": "Edel",
-   "location": "Hamburg",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/edel/senior-product-manager-horspiele-family-entertainment-hamburg-440104",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Senior Project Leader, Discovery Oncology Programs",
@@ -2690,7 +2800,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/athebio/senior-project-leader-discovery-oncology-programs-zurich-320608",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Senior Quality Assurance Officer",
@@ -2701,95 +2811,84 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/vitestro/senior-quality-assurance-officer-utrecht-292687",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior RAN Expert, Planning and Optimisation (m/f/d)",
-   "company": "Nc Group",
-   "location": "Düsseldorf",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/nc-group/senior-ran-expert-planning-and-optimisation-dusseldorf-174326",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Remote Software Support (m/w/d)",
-   "company": "Ubica Robotics",
-   "location": "Bremen",
-   "country": "Germany",
-   "remote": true,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/ubica-robotics/senior-remote-software-support-bremen-88222",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior SecOps Team Lead",
-   "company": "Equativ",
-   "location": "Paris",
-   "country": "France",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/equativ/senior-secops-team-lead-paris-205593",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Software Engineer",
-   "company": "Harmonic Security Inc",
-   "location": "London, England - Hybrid",
+   "title": "Senior Research Scientist",
+   "company": "Physicsx",
+   "location": "London",
    "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/harmonic-security-inc/senior-software-engineer-london-21765",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/physicsx/senior-research-scientist-london-79345",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Software Engineer (Front-End) - Pay Web",
-   "company": "Olo",
-   "location": "Belfast, Northern Ireland, Remote",
-   "country": "Ireland",
-   "remote": true,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/olo/remote-senior-software-engineer-front-end-pay-web-437526",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Software Engineer, Event Streaming Systems",
-   "company": "Deliveroo ",
-   "location": "London, England, United Kingdom",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/senior-software-engineer-event-streaming-systems-london-449082",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Software Engineer, Privacy",
-   "company": "mozilla",
+   "title": "Senior Sales Engineer",
+   "company": "Elitetechnology",
    "location": "",
    "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/mozilla/senior-software-engineer-privacy-386548",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/elitetechnology/senior-sales-engineer-421383",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Software Engineer, Privacy",
-   "company": "mozilla",
+   "title": "Senior Sales Engineer, Enterprise",
+   "company": "Fivetran",
+   "location": "Remote",
+   "country": "Europe/Other",
+   "remote": true,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/fivetran/remote-senior-sales-engineer-enterprise-289438",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Senior Software Development Engineer in Test (SDET)",
+   "company": "capco",
    "location": "",
    "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/mozilla/senior-software-engineer-privacy-262058",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-software-development-engineer-in-test-sdet-387756",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Senior Software Engineer (Frontend focus)",
+   "company": "Ecosia",
+   "location": "Berlin / fully remote",
+   "country": "Germany",
+   "remote": true,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-berlin-122443",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Senior Software Engineer (Frontend focus, Parental cover)",
+   "company": "Ecosia",
+   "location": "Berlin / fully remote",
+   "country": "Germany",
+   "remote": true,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/ecosia/senior-software-engineer-frontend-focus-parental-cover-berlin-295986",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Senior Software Engineer (Onboard Services)",
+   "company": "Uforce",
+   "location": "United Kingdom - London",
+   "country": "UK",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/uforce/senior-software-engineer-onboard-services-london-342233",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Senior Software Engineer, Privacy",
@@ -2800,62 +2899,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/mozilla/senior-software-engineer-privacy-265840",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior Staff Engineer, iOS",
-   "company": "Alphasense",
-   "location": "",
-   "country": "Europe/Other",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/alphasense/senior-staff-engineer-ios-55269",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Supply Chain Planner (All Genders)",
-   "company": "Ahead Gmbh",
-   "location": "Hamburg Office",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/ahead-gmbh/senior-supply-chain-planner-all-genders-hamburg-office-53366",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Systems Integration Engineer (All Genders)",
-   "company": "Skdse",
-   "location": "Munich, Bavaria",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-systems-integration-engineer-all-genders-munich-bavaria-223215",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Talent Program Manager (m/f/d)",
-   "company": "isaraerospace",
-   "location": "Parsdorf, Bavaria",
-   "country": "Europe/Other",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-talent-program-manager-parsdorf-bavaria-433058",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Senior Value Consultant - EMEA",
-   "company": "Klaviyo",
+   "title": "Senior Technical Program Manager – GPU & Cloud Capacity Planning (Agentic Search)",
+   "company": "Nebius",
    "location": "London",
    "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/klaviyo/senior-value-consultant-emea-london-216843",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-technical-program-manager-gpu-cloud-capacity-planning-agentic-search-london-366214",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Senior relatiebeheerder zakelijk",
@@ -2866,29 +2921,40 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/heinenoordzicht-groep/senior-relatiebeheerder-zakelijk-utrecht-86793",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Senior/Strategic Account Executive – ISV (m/f/d)",
-   "company": "DocuWare",
-   "location": "Germering / Germany",
-   "country": "Germany",
+   "title": "Servicetechniker Elektrotechnik (m/w/d) Aachen",
+   "company": "MY Humancapital GmbH",
+   "location": "Aachen",
+   "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/docuware/senior-strategic-account-executive-isv-germering-germany-445270",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/servicetechniker-elektrotechnik-aachen-424678",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Software Engineer - Digital Assets",
-   "company": "Optiverus",
+   "title": "Site Reliability Engineer",
+   "company": "Mistral.ai",
+   "location": "Paris",
+   "country": "France",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/site-reliability-engineer-paris-282845",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Software Engineer",
+   "company": "Janestreet",
    "location": "London",
    "country": "UK",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/software-engineer-digital-assets-london-73282",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/software-engineer-london-39880",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Software Engineer, Insurance Platform",
@@ -2899,7 +2965,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/insify/software-engineer-insurance-platform-amsterdam-455",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Software Engineer, Knowledge Engine  – Data Infrastructure",
@@ -2910,29 +2976,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/exa/software-engineer-knowledge-engine-data-infrastructure-zurich-69746",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Software Engineering /Data and AI Engineering/ IT-Management Consultant (2026/27 Graduate) (m/f/d)",
-   "company": "Netlight",
-   "location": "Hamburg",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/netlight/software-engineering-data-and-ai-engineering-it-management-consultant-2026-27-graduate-hamburg-304537",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Software Engineering Intern - Fullstack (x/f/m) - Paris",
-   "company": "Doctolib",
-   "location": "Paris",
-   "country": "France",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/software-engineering-intern-fullstack-paris-levallois-perret-421587",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Software Frontend Engineer - Payment Lifecycle (Paris or Full Remote France)",
@@ -2943,7 +2987,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-116480",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Software Test Engineer",
@@ -2954,18 +2998,40 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-281286",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Software-Entwickler (m/w/d) C++",
-   "company": "encontec GmbH",
-   "location": "Aalen, Baden-Württemberg, Deutschland",
+   "title": "Software Tester (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
    "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/encontec-gmbh/software-entwickler-c-aalen-376581",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-413954",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-79835",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Softwareentwickler Embedded Systems (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Dresden",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-63811",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Solution Architect",
@@ -2976,40 +3042,51 @@
    "visa": false,
    "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/solution-architect-zurich-190589",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Staff Analytics - Data Analytics Solutions",
-   "company": "Decathlontechnology",
-   "location": "Paris, Paris; Villeneuve-d'Ascq, Nord",
+   "title": "Solution Consulting Manager",
+   "company": "Rillet",
+   "location": "Remote",
+   "country": "Europe/Other",
+   "remote": true,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/rillet/remote-solution-consulting-manager-175336",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Spécialiste Support Paie",
+   "company": "Alassio",
+   "location": "Paris",
    "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/staff-analytics-data-analytics-solutions-paris-paris-villeneuve-dascq-nord-446255",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alassio/specialiste-support-paie-paris-41706",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Staff Android Engineer",
-   "company": "Alphasense",
-   "location": "London, Greater London",
-   "country": "UK",
-   "remote": false,
+   "company": "DNA.inc",
+   "location": "Remote job",
+   "country": "Europe/Other",
+   "remote": true,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/alphasense/staff-android-engineer-london-greater-london-44846",
+   "url": "https://www.arbeitnow.nl/jobs/companies/dnainc/remote-staff-android-engineer-amsterdam-223056",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Staff Hardware System Test Engineer",
-   "company": "Graphcore",
-   "location": "Bristol; Cambridge",
-   "country": "UK",
+   "title": "Staff Data Scientist, Trust & Safety",
+   "company": "Vinteden",
+   "location": "Amsterdam",
+   "country": "Netherlands",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/staff-hardware-system-test-engineer-bristol-cambridge-315165",
+   "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/staff-data-scientist-trust-safety-amsterdam-127159",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One)",
@@ -3020,29 +3097,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/filigran/staff-software-engineer-ai-post-training-inference-full-stack-model-efficiency-xtm-one-france-233324",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Staff Software Engineer, Tools & Systems",
-   "company": "mozilla",
-   "location": "",
-   "country": "Europe/Other",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/mozilla/staff-software-engineer-tools-systems-308436",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Staff Software Engineer, Tools & Systems",
-   "company": "mozilla",
-   "location": "",
-   "country": "Europe/Other",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/mozilla/staff-software-engineer-tools-systems-13922",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Staff Software Engineer, Tools & Systems",
@@ -3053,29 +3108,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/mozilla/staff-software-engineer-tools-systems-143009",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Stage - Strategy & Operations (x/f/m) - mars 2027",
-   "company": "Doctolib",
-   "location": "Paris",
+   "title": "Stage - Assistant.e Chef de Produit PAP Maille et Jersey H/F",
+   "company": "AMI PARIS",
+   "location": "Paris, Île-de-France, France",
    "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/stage-strategy-operations-mars-2027-levallois-perret-274603",
+   "url": "https://www.arbeitnow.fr/jobs/companies/ami-paris/stage-assistante-chef-de-produit-pap-maille-et-jersey-h-f-paris-234359",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Stage Recruitment (vanaf september 2026)",
-   "company": "The Trainee Company",
-   "location": "Bunnik, Utrecht, Nederland",
-   "country": "Netherlands",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/stage-recruitment-vanaf-september-2026-bunnik-353835",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Stageplaats bij Pharmapartners",
@@ -3086,29 +3130,18 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/pharmapartners/stageplaats-bij-pharmapartners-oosterhout-285364",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Strategic Account Executive, Legal",
-   "company": "Alphasense",
-   "location": "London, Greater London",
-   "country": "UK",
-   "remote": false,
+   "title": "Strategic Account Manager Public Sector (m/w/d)",
+   "company": "virtual7 GmbH",
+   "location": "Homeoffice",
+   "country": "Europe/Other",
+   "remote": true,
    "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/alphasense/strategic-account-executive-legal-london-greater-london-375174",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-strategic-account-manager-public-sector-karlsruhe-457798",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Strategic Account Manager",
-   "company": "Omnea",
-   "location": "London",
-   "country": "UK",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/omnea/strategic-account-manager-london-366203",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Strategic Customer Success Partner Coach - France",
@@ -3119,18 +3152,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-strategic-customer-success-partner-coach-france-275247",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Superviseur D'agence H/F",
-   "company": "RENTSCAPE",
-   "location": "Paris",
-   "country": "France",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/rentscape/superviseur-dagence-h-f-paris-164613",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Supply Chain Lead",
@@ -3141,29 +3163,7 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/rnrssolutions/supply-chain-lead-netherlands-52734",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "TRACKING & ANALYTICS ENGINEER (m/w/d)",
-   "company": "Rausgegangen GmbH",
-   "location": "Köln",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/rausgegangen-gmbh/tracking-analytics-engineer-koln-278441",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "TUM Venture Labs: Director Technology, AI & Security (m/f/d)",
-   "company": "UnternehmerTUM gGmbH",
-   "location": "München Kreativquartier",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/unternehmertum-ggmbh/tum-venture-labs-director-technology-ai-security-munchen-kreativquartier-251843",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Talent & People Ops",
@@ -3174,18 +3174,29 @@
    "visa": false,
    "url": "https://www.arbeitnow.fr/jobs/companies/parallel/talent-people-ops-paris-298155",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Talent Acquisition Manager (m/w/d)",
-   "company": "LANCH",
-   "location": "Berlin",
-   "country": "Germany",
+   "title": "Teamleider Bezorging Breda",
+   "company": "Crisp",
+   "location": "Breda",
+   "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/lanch/talent-acquisition-manager-berlin-369738",
+   "url": "https://www.arbeitnow.nl/jobs/companies/crisp/teamleider-bezorging-breda-271154",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Teamleiter Technischer Vertrieb (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Ulm",
+   "country": "Europe/Other",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/teamleiter-technischer-vertrieb-ulm-429163",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Tech Lead Full-Stack Rails Engineer",
@@ -3197,29 +3208,18 @@
    "salary": "$170k - $200k",
    "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
    "source": "Remotive",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Technical Product Manager (d/f/m) - People Intelligence Apps",
-   "company": "Taxfix",
-   "location": "Berlin",
-   "country": "Germany",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/taxfix/technical-product-manager-people-intelligence-apps-berlin-424784",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Technical Product Manager - Production Data Storage (x/f/m)",
-   "company": "Doctolib",
+   "title": "Technical Program Manager, Cloud",
+   "company": "Mistral.ai",
    "location": "Paris",
    "country": "France",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/technical-product-manager-production-data-storage-levallois-perret-485724",
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/technical-program-manager-cloud-paris-139001",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "Technical Project Manager (Software)",
@@ -3230,18 +3230,29 @@
    "visa": false,
    "url": "https://www.arbeitnow.nl/jobs/companies/mujin/technical-project-manager-software-best-netherlands-36904",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Technischer Vertrieb & Service Agrardrohnen (m/w/d)",
-   "company": "Weber Agrar Robotik GmbH",
-   "location": "Grünstadt",
-   "country": "Europe/Other",
+   "title": "Technischer Redakteur (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/weber-agrar-robotik-gmbh/technischer-vertrieb-service-agrardrohnen-grunstadt-295476",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/technischer-redakteur-munich-484698",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Technischer Vertriebsmitarbeiter Außendienst (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Munich",
+   "country": "Germany",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/technischer-vertriebsmitarbeiter-aussendienst-munich-209710",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   },
   {
    "title": "Tier III Service Desk Engineer",
@@ -3253,29 +3264,7 @@
    "salary": "",
    "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
    "source": "Remotive",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Traineeship Data & Analytics",
-   "company": "The Trainee Company",
-   "location": "Bunnik, Utrecht, Nederland",
-   "country": "Netherlands",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/traineeship-data-analytics-bunnik-262660",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Traineeship Finance & Control Publieke Sector",
-   "company": "The Trainee Company",
-   "location": "Bunnik, Utrecht, Nederland",
-   "country": "Netherlands",
-   "remote": false,
-   "visa": false,
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/traineeship-finance-control-publieke-sector-bunnik-428422",
-   "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
    "title": "US Remote Patient Care Advocate (Customer Service)",
@@ -3287,29 +3276,40 @@
    "salary": "$25k - $35k",
    "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
    "source": "Remotive",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Werkstudent (m/w/d) Grafik / Art Direction",
-   "company": "Calumet",
-   "location": "Hamburg - Office",
+   "title": "Unsolicited Application / Initiativbewerbung (all genders)",
+   "company": "væridion",
+   "location": "Munich HQ",
    "country": "Germany",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/calumet/werkstudent-grafik-art-direction-hamburg-office-346269",
+   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/unsolicited-application-initiativbewerbung-all-genders-munich-401253",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
   },
   {
-   "title": "Werkstudent (m/w/d) dpa-Custom Content",
-   "company": "dpa Deutsche Presse-Agentur GmbH",
-   "location": "Hamburg",
-   "country": "Germany",
+   "title": "VP Engineering, Ongoing Monitoring",
+   "company": "tide",
+   "location": "",
+   "country": "Europe/Other",
    "remote": false,
    "visa": false,
-   "url": "https://www.arbeitnow.com/jobs/companies/dpa-deutsche-presse-agentur-gmbh/werkstudent-dpa-custom-content-hamburg-342649",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tide/vp-engineering-ongoing-monitoring-134167",
    "source": "Arbeitnow",
-   "date": "2027-01-01"
+   "date": "2027-01-02"
+  },
+  {
+   "title": "VP, Production Platform",
+   "company": "Mistral.ai",
+   "location": "Paris",
+   "country": "France",
+   "remote": false,
+   "visa": false,
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/vp-production-platform-paris-434665",
+   "source": "Arbeitnow",
+   "date": "2027-01-02"
   }
  ]
 }
